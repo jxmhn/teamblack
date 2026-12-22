@@ -1,0 +1,2856 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101010"><meta name="description" content="TEAM BLACK — 비공식 팬 창작물, 가상의 종합격투기 선수단 아카이브."><title>TEAM BLACK | Fan Archive</title><style>
+:root{--black:#111110;--paper:#f4f3ef;--white:#fff;--line:#d2d1ca;--muted:#777871;--accent:#dbff3f;--dark-line:#333431;--max:1360px;--display:"Arial Black","Arial Bold",Impact,Arial,sans-serif;--body:Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--black);font-family:var(--body);font-size:16px;line-height:1.65}button,input,select{font:inherit}button,a{touch-action:manipulation}a{color:inherit;text-decoration:none}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #90a500;outline-offset:4px}button:disabled{cursor:default;opacity:.45}.wrap{width:min(100% - 72px,var(--max));margin:auto}.skip{position:absolute;left:-1000px;background:var(--white);z-index:100}.skip:focus{left:10px;top:10px}.topline{background:#191919;color:#ddd;font-size:12px;letter-spacing:.04em}.topline .wrap{display:flex;justify-content:space-between;align-items:center;min-height:32px;gap:16px}.topline span{color:#b3b3af}.site-header{background:var(--black);color:var(--white);position:sticky;top:0;z-index:20;border-bottom:1px solid #333}.header-inner{display:flex;align-items:center;gap:25px;min-height:76px}.wordmark{font-family:var(--display);font-size:22px;font-weight:900;letter-spacing:-1.7px;line-height:1;white-space:nowrap}.wordmark small{display:block;letter-spacing:2px;font:700 9px var(--body);margin-top:7px;color:#aaa}.nav{display:flex;justify-content:center;gap:clamp(10px,1.4vw,24px);flex:1}.nav a{font-weight:700;font-size:13px;letter-spacing:.025em;color:#a6a6a3;padding:26px 0 22px;border-bottom:3px solid transparent;white-space:nowrap}.nav a:hover,.nav a.active{color:white;border-color:var(--accent)}.header-actions{display:flex;align-items:center;gap:12px;white-space:nowrap}.lang{display:flex;gap:5px;font-size:13px}.lang button{background:none;color:#999;border:0;padding:5px 2px;font-weight:700}.lang button.selected{color:white}.portal-link{font-size:12px;font-weight:700;color:#fff;border:1px solid #555;padding:7px 11px}.portal-link:hover{border-color:var(--accent);color:var(--accent)}.menu-toggle{display:none;background:transparent;color:white;border:1px solid #555;padding:5px 10px;font-size:18px}.hero{background:var(--black);color:white;overflow:hidden}.hero .wrap{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);min-height:600px;align-items:stretch;position:relative}.hero-main{padding:72px 0 58px;position:relative;z-index:1}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:800;text-transform:uppercase;line-height:1.4;color:var(--muted)}.hero .eyebrow{color:#aaa;display:flex;align-items:center;gap:12px}.hero .eyebrow:before{content:"";width:9px;height:9px;background:var(--accent);display:inline-block}.hero-title{margin:27px 0 25px;font-family:var(--display);font-size:clamp(56px,7.5vw,118px);font-weight:950;line-height:.86;letter-spacing:-.072em;display:flex;flex-direction:column;align-items:flex-start}.hero-title span{display:block}.hero-title span:nth-child(1){color:#8e8e87}.hero-title span:nth-child(2){color:#a4a49d}.hero-title span:nth-child(3){color:#bdbdb5}.hero-title span:nth-child(4){color:#e0e0d9}.hero-title span:nth-child(5){color:var(--accent)}.hero-bottom{display:flex;align-items:center;gap:24px;margin-top:33px}.hero-bottom p{margin:0;color:#b7b7ae;font-size:14px;max-width:220px}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--black);color:white;border:1px solid var(--black);padding:13px 20px;font-size:14px;font-weight:750;line-height:1.3;min-height:46px;white-space:nowrap}.btn:hover{background:#333}.btn.accent{background:var(--accent);color:#111;border-color:var(--accent)}.btn.accent:hover{background:white;border-color:white}.btn.ghost{background:transparent;border-color:#666;color:white}.btn.light{background:transparent;color:var(--black);border-color:var(--line)}.btn.light:hover{background:#e4e3dd}.hero-side{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:58px 0 58px 36px;overflow:hidden}.hero-pattern{position:absolute;inset:0;background:repeating-linear-gradient(122deg,transparent 0px,transparent 31px,#33342b 32px,#33342b 33px,transparent 34px,transparent 43px);mask-image:linear-gradient(90deg,transparent,#000 35%);opacity:.8;pointer-events:none}.hero-annotation{position:relative;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.13em;color:#aaa;margin-bottom:16px}.result-card{position:relative;background:var(--paper);color:var(--black);padding:27px 28px 24px;box-shadow:0 15px 70px #0007;border-top:7px solid var(--accent);overflow:hidden}.result-card .r-top{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;padding-bottom:18px;border-bottom:1px solid var(--line)}.event-no{font-family:var(--display);font-size:clamp(39px,5vw,68px);line-height:.95;letter-spacing:-.07em;margin:8px 0 0}.event-result{text-align:right;line-height:1.15}.event-result b{font-family:var(--display);font-size:38px;letter-spacing:-.04em}.event-result small{display:block;font-size:13px}.pair{padding:23px 0 19px;display:grid;gap:10px}.pair h2{font:900 clamp(25px,3vw,45px)/.99 var(--display);letter-spacing:-.055em;margin:0;overflow-wrap:anywhere}.pair .versus{display:flex;align-items:center;gap:10px;font-weight:800;font-size:12px;color:var(--muted)}.pair .versus:after{height:1px;background:var(--line);content:"";flex:1}.pair .nick{font-size:12px;font-weight:800;letter-spacing:.14em;color:#717169}.r-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:18px;gap:12px}.r-bottom small{font-size:13px;color:#555}.hero-side .tagline{position:relative;font-size:12px;letter-spacing:.21em;color:#aaa;margin-top:18px;align-self:flex-end;font-weight:700}.ticker{background:var(--accent);border-bottom:1px solid #c8e630;overflow:hidden}.ticker .wrap{display:flex;gap:20px;justify-content:space-between;padding:12px 0;font-size:13px;font-weight:800;letter-spacing:.035em}.ticker span{display:flex;align-items:center;gap:9px}.ticker span:not(:last-child):after{content:"";display:inline-block;width:5px;height:5px;background:#111;transform:rotate(45deg);margin-left:10px}.section{padding:70px 0}.section.compact{padding:45px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:25px}.section-head h2,.page-heading h1{font:950 clamp(40px,6vw,85px)/.98 var(--display);letter-spacing:-.065em;margin:5px 0 0}.section-head h2{font-size:clamp(32px,4vw,53px)}.section-head p{margin:8px 0 0;color:#65665f;font-size:15px}.text-link{font-size:14px;font-weight:800;border-bottom:1px solid currentColor;white-space:nowrap}.text-link:hover{color:#777}.home-updates{display:grid;grid-template-columns:1.4fr 1fr;gap:55px}.list-row{display:grid;grid-template-columns:minmax(75px,110px) 1fr 14px;gap:15px;align-items:center;padding:19px 4px;border-bottom:1px solid var(--line)}.list-row:first-child{border-top:1px solid var(--black)}.list-row:hover{background:#e9e8e2}.list-row .meta,.muted{color:#73746e;font-size:13px}.list-row b{font-size:15px;line-height:1.5}.list-row .plus{font-size:20px;color:#666}.dark-section{background:var(--black);color:white}.dark-section .section-head p,.dark-section .eyebrow{color:#b4b4ac}.roster{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.athlete{position:relative;min-height:222px;padding:23px 25px 23px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border-right:1px solid var(--line);border-bottom:1px solid var(--line);isolation:isolate}.athlete:hover{background:#e7e7df}.athlete .initials{position:absolute;font:900 115px/.8 var(--display);letter-spacing:-.11em;color:#e5e4dc;right:12px;top:28px;z-index:-1}.athlete h3{font-size:25px;letter-spacing:-.04em;line-height:1.15;margin:10px 0 4px}.athlete .label{font-weight:800;font-size:12px;letter-spacing:.13em;color:#74756f}.athlete .detail{font-size:14px;color:#666;line-height:1.35}.athlete .bottom{display:flex;justify-content:space-between;align-items:center;gap:12px}.athlete.featured{background:#20201f;color:white;border-color:#444}.athlete.featured:hover{background:#333}.athlete.featured .initials{color:#343431}.athlete.featured .detail,.athlete.featured .label{color:#b6b6b0}.athlete.featured .bottom{color:var(--accent)}.dark-section .roster{border-color:#444}.dark-section .athlete{border-color:#444}.dark-section .athlete:not(.featured):hover{background:#242422}.dark-section .athlete .initials{color:#282826}.dark-section .athlete .detail,.dark-section .athlete .label{color:#aaa}.dark-section .athlete .bottom{color:var(--accent)}.page-top{padding:56px 0 40px;background:var(--black);color:white}.page-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}.page-heading p{color:#adada4;margin:10px 0 0;max-width:630px}.page-heading .eyebrow{color:var(--accent)}.breadcrumb{font-size:13px;color:#777;margin-bottom:24px}.breadcrumb a{text-decoration:underline}.content{min-height:55vh;padding:42px 0 75px}.content.narrow{max-width:900px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:25px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.panel{background:#fff;padding:28px;border:1px solid var(--line)}.panel h2,.panel h3{line-height:1.15;letter-spacing:-.035em;margin-top:0}.panel h2{font-size:27px}.panel p:last-child{margin-bottom:0}.block{padding:26px 0;border-bottom:1px solid var(--line)}.block h3{margin:0 0 8px}.values{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:#3a3a35;border:1px solid #3a3a35}.value{background:#151514;color:white;padding:22px 14px;min-height:140px;display:flex;flex-direction:column;justify-content:space-between}.value b{font:900 clamp(16px,2vw,30px)/1 var(--display);letter-spacing:-.055em;overflow-wrap:anywhere}.value span{color:#bcbcb1;font-size:14px}.value:last-child{background:var(--accent);color:#111}.value:last-child span{color:#333}.person-hero{background:#171717;color:white;display:grid;grid-template-columns:1.2fr .8fr;min-height:280px;position:relative;overflow:hidden}.person-info{padding:38px;z-index:1}.person-info h2{margin:11px 0;font:950 clamp(42px,6vw,85px)/.96 var(--display);letter-spacing:-.06em;overflow-wrap:anywhere}.person-info .eyebrow{color:var(--accent)}.person-initials{align-self:center;text-align:center;font:950 clamp(90px,20vw,260px)/.8 var(--display);color:#30302e;letter-spacing:-.13em;padding-right:20px}.statline{display:flex;border:1px solid var(--line);background:white}.stat{padding:19px 25px;flex:1;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat b{display:block;font:900 38px/.95 var(--display);letter-spacing:-.045em;margin:5px 0}.stat span{font-size:12px;color:#777;letter-spacing:.09em;text-transform:uppercase}.person-body{display:grid;grid-template-columns:1.4fr 1fr;gap:30px;margin-top:30px}.person-body h3{margin:0 0 10px;font-size:22px}.linkpanel{display:block;padding:23px;border:1px solid var(--line);background:white}.linkpanel:hover{background:#eae9e3}.linkpanel strong{font-size:23px;display:block;line-height:1.2}.table-scroll{overflow-x:auto;border-top:2px solid var(--black);background:#fff}.records{border-collapse:collapse;width:100%;min-width:650px;text-align:left}.records th{font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:700;background:#e8e7e1;color:#555}.records td,.records th{padding:15px 16px;border-bottom:1px solid var(--line)}.records td{font-size:14px}.records td.event{font-size:19px;letter-spacing:-.04em;font-weight:900}.records tr[data-url]{cursor:pointer}.records tr[data-url]:hover{background:#f0f1e8}.win,.loss{display:inline-block;font-size:12px;font-weight:850;padding:4px 8px;line-height:1;background:#e0eed8;color:#234922}.loss{background:#f2dedc;color:#8a2529}.fight-detail{background:#171717;color:white;padding:35px}.fight-versus{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:center;padding:28px 0}.fight-versus h2{font:900 clamp(26px,4vw,54px)/1 var(--display);letter-spacing:-.05em;margin:12px 0 0;overflow-wrap:anywhere}.fight-versus .vs{color:#777;font-weight:900}.fight-versus div:last-child{text-align:right}.fight-detail .eyebrow{color:var(--accent)}.fight-detail .statline{color:white;background:transparent;border-color:#555}.fight-detail .stat{border-color:#555}.fight-detail .stat span{color:#aaa}.fight-detail .stat b{font-size:clamp(24px,4vw,44px)}.fight-graph{display:grid;gap:13px}.graph-row{display:grid;grid-template-columns:80px 1fr 45px;gap:12px;align-items:center;font-size:14px}.bartrack{height:15px;background:#ddd}.bar{height:100%;background:#333}.graph-row:first-child .bar{background:#a8b92d}.board-toolbar{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:18px;flex-wrap:wrap}.tabs{display:flex;gap:0;flex-wrap:wrap}.tab{background:transparent;border:1px solid var(--line);padding:10px 16px;color:#555;font-weight:700;font-size:14px;margin-right:-1px}.tab.active{background:var(--black);color:white;border-color:var(--black)}.search{border:1px solid var(--line);background:white;min-height:43px;padding:8px 13px;min-width:230px;max-width:100%;font-size:14px}.board{border-top:2px solid var(--black)}.board-row{display:grid;grid-template-columns:75px minmax(0,1fr) 170px 80px;gap:18px;align-items:center;padding:19px 12px;border-bottom:1px solid var(--line)}.board-row:hover{background:#eae9e2}.board-row strong{font-size:16px;line-height:1.5;display:block}.board-row .meta{color:#73746e;font-size:13px}.board-row .status{text-align:right;font-size:13px;color:#70716a}.category{font-size:13px;font-weight:800;color:#777}.pagination{display:flex;justify-content:center;gap:8px;margin:26px 0}.pagination button{border:1px solid var(--line);background:transparent;padding:7px 13px}.pagination button.active{background:var(--black);color:white;border-color:var(--black)}.article{background:white;border-top:2px solid var(--black);padding:30px clamp(20px,5vw,60px) 44px}.article h2{font-size:clamp(25px,4vw,38px);line-height:1.3;letter-spacing:-.045em;margin:10px 0 16px}.article .metaline{color:#74746e;display:flex;gap:14px;flex-wrap:wrap;font-size:14px;border-bottom:1px solid var(--line);padding-bottom:20px}.article .articlebody{padding:30px 0;white-space:pre-line;line-height:1.9}.article .reply{background:var(--paper);border-left:3px solid #222;padding:24px;margin:10px 0}.reply p{white-space:pre-line;margin-bottom:0}.article .reply .eyebrow{color:#111}.backline{display:flex;justify-content:space-between;gap:10px;margin:22px 0}.facility{padding:26px;background:#fff;min-height:170px}.facility h3{margin:8px 0;font-size:22px;line-height:1.2}.facility p{font-size:15px;color:#666;margin:10px 0}.hours-big{font:900 clamp(30px,5vw,60px)/1 var(--display);letter-spacing:-.065em;margin:14px 0}.hours-row{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:10px 0;gap:15px;font-size:14px}.portal-panel{max-width:670px;margin:auto;padding:38px;background:white;border-top:5px solid var(--black);box-shadow:0 12px 40px #0001}.portal-panel h2{font:900 37px/1 var(--display);letter-spacing:-.045em;margin:10px 0 15px}.portal-panel p{color:#666}.formlabels{display:grid;gap:8px}.pin{width:100%;padding:12px;border:1px solid #aaa;background:#fafafa}.formlabels label{font-weight:700;font-size:14px}.error{color:#a52323;font-size:14px}.portal-panel form .btn{width:100%;margin-top:8px}.portal-grid{display:grid;grid-template-columns:1fr 2.1fr;gap:26px}.portal-menu{background:#161616;color:#fff;padding:24px;align-self:start}.portal-menu h3{font-size:23px;margin:0 0 18px}.portal-menu a{display:block;font-size:14px;padding:10px 0;border-bottom:1px solid #444}.portal-menu .btn{margin-top:20px}.schedule{background:white;border:1px solid var(--line);padding:20px;margin:20px 0}.schedule h3{margin:0 0 12px}.schedule .hours-row:last-child{border-bottom:1px solid var(--line)}.smallnote{font-size:13px;color:#6d6e67;margin:15px 0}.empty{padding:40px;text-align:center;color:#666;border-bottom:1px solid var(--line)}.footer{background:#101010;color:#ddd;padding:50px 0 27px}.footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:25px;border-bottom:1px solid #3a3a3a;padding-bottom:35px}.footer-mark{font:900 38px/1 var(--display);letter-spacing:-.06em;color:white}.footer h3{color:white;font-size:13px;letter-spacing:.09em;margin:0 0 12px}.footer p,.footer a{font-size:14px;color:#aaa;margin:5px 0}.footer a:hover{color:var(--accent)}.footer-nav{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}.footer-bottom{display:flex;justify-content:space-between;gap:24px;padding-top:20px;color:#858585;font-size:12px}.footer-bottom a{text-decoration:underline;font-size:12px}.mobile-only{display:none}.section-head .eyebrow{margin:0}.tag{display:inline-flex;background:#e8e7e1;font-size:12px;padding:2px 7px;font-weight:700}.detail-head{margin-bottom:27px}.two-cols{display:grid;grid-template-columns:1fr 1fr;gap:25px}.doc-meta{font-size:13px;color:#888}.home-info{display:flex;justify-content:space-between;gap:28px;align-items:center}.home-info .hours-big{margin:0}
+@media(max-width:1180px){.wrap{width:calc(100% - 48px)}.header-inner{gap:18px}.nav{gap:11px}.nav a{font-size:12px}.portal-link{padding:6px}.hero .wrap{min-height:540px}.hero-main{padding:56px 0 47px}.hero-side{padding-left:22px}.hero-title{font-size:clamp(52px,8vw,94px)}}
+@media(max-width:1000px){.nav{display:none;position:absolute;top:100%;left:0;right:0;background:#151515;flex-direction:column;padding:10px 24px 24px;gap:0;border-bottom:1px solid #555}.nav.open{display:flex}.nav a{padding:13px 5px;border-bottom:1px solid #333;font-size:15px}.nav a.active{color:var(--accent);border-color:#555}.header-actions{margin-left:auto}.menu-toggle{display:block}.home-updates{gap:28px}.hero .wrap{grid-template-columns:1fr .9fr}.hero-title{font-size:clamp(47px,8vw,77px)}.roster{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.wrap{width:calc(100% - 32px)}.topline .wrap{min-height:32px;justify-content:center;font-size:11px}.topline .extra{display:none}.header-inner{min-height:62px;gap:10px}.wordmark{font-size:20px}.wordmark small{font-size:8px;letter-spacing:1.5px}.header-actions{gap:9px}.portal-link{display:none}.hero .wrap{display:block;min-height:0}.hero-main{padding:40px 0 22px}.hero-title{font-size:clamp(48px,12vw,90px);margin:21px 0;line-height:.91}.hero-bottom{margin-top:23px;gap:15px}.hero-bottom p{font-size:13px}.hero-side{padding:20px 0 32px}.hero-annotation{font-size:11px;margin-bottom:12px}.result-card{padding:19px}.event-no{font-size:45px}.pair h2{font-size:31px}.hero-side .tagline{font-size:11px}.ticker .wrap{gap:7px;flex-wrap:wrap;font-size:11px;justify-content:center}.ticker span:not(:last-child):after{margin-left:3px;width:4px;height:4px}.section{padding:42px 0}.section-head{align-items:end;gap:8px;margin-bottom:18px}.section-head h2{font-size:35px}.section-head p{font-size:13px}.text-link{font-size:12px}.home-updates,.grid2,.two-cols,.person-body,.portal-grid{grid-template-columns:1fr;gap:26px}.home-updates{gap:40px}.roster{grid-template-columns:repeat(2,1fr)}.athlete{min-height:180px;padding:18px 14px}.athlete .initials{font-size:86px}.athlete h3{font-size:21px}.athlete .detail,.athlete .bottom{font-size:12px}.page-top{padding:36px 0 30px}.page-heading{display:block}.page-heading h1{font-size:clamp(40px,11vw,66px)}.page-heading p{font-size:14px}.content{padding:29px 0 42px}.values{grid-template-columns:1fr}.value{min-height:66px;flex-direction:row;align-items:center;gap:20px;padding:18px}.value b{font-size:25px}.grid3{grid-template-columns:1fr 1fr}.facility{padding:19px;min-height:150px}.facility h3{font-size:20px}.facility p{font-size:14px}.person-hero{grid-template-columns:1fr;min-height:225px}.person-info{padding:27px}.person-initials{position:absolute;right:10px;bottom:12px;font-size:145px;z-index:0}.stat{padding:13px 15px}.stat b{font-size:30px}.stat span{font-size:10px}.fight-detail{padding:22px 16px}.fight-versus{gap:10px}.fight-versus h2{font-size:27px}.fight-versus .eyebrow{font-size:10px}.fight-detail .stat{padding:12px}.fight-detail .stat b{font-size:26px}.board-row{grid-template-columns:65px 1fr 70px;gap:8px;padding:15px 4px;align-items:start}.board-row strong{font-size:14px}.board-row .date{grid-column:2;grid-row:2;font-size:12px}.board-row .status{grid-column:3;grid-row:1;font-size:12px}.board-row .category{font-size:12px}.board-toolbar{align-items:stretch}.search{width:100%}.tab{padding:9px 13px;font-size:13px}.list-row{grid-template-columns:75px 1fr 12px;gap:8px;padding:15px 3px}.list-row b{font-size:14px}.list-row .meta{font-size:12px}.article{padding:25px 19px}.article .articlebody{padding:24px 0}.portal-panel{padding:25px}.portal-menu{padding:16px}.portal-menu a{display:inline-block;margin-right:12px}.footer-top{grid-template-columns:1fr 1fr}.footer-top>div:first-child{grid-column:1/-1}.footer-bottom{flex-direction:column;gap:12px}.footer-mark{font-size:33px}.home-info{align-items:flex-start;flex-direction:column}.home-info .hours-big{font-size:45px}.mobile-only{display:block}}
+@media(max-width:370px){.hero-title{font-size:45px}.hero-bottom{align-items:flex-start;flex-direction:column}.roster,.grid3{grid-template-columns:1fr}.athlete{min-height:150px}.header-actions{gap:5px}.fight-versus h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* V2: athlete career lists and members-only forum. */
+.career-section{max-width:100%}.career-list{border-top:2px solid var(--black);background:#fff}.career-row{display:grid;grid-template-columns:125px minmax(0,1fr);gap:20px;padding:19px 22px;border-bottom:1px solid var(--line);align-items:center}.career-date{font-size:14px;color:#62635b;font-variant-numeric:tabular-nums}.career-row strong{font-size:16px;line-height:1.5}.archive-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:22px}.archive-stats>div{padding:19px 15px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px}.archive-stats>div:last-child{border:0}.archive-stats span{font-size:13px;color:#70716a;font-weight:700}.archive-stats b{font:900 42px/1 var(--display);letter-spacing:-.06em}.method-row{grid-template-columns:80px 1fr 45px}.portal-content{min-width:0}.portal-menu .portal-active{color:var(--accent);font-weight:800}.forum-columns,.forum-row{display:grid;grid-template-columns:minmax(0,1fr) 105px 120px;gap:14px;align-items:center}.forum-columns{padding:11px 12px;background:#e9e8e1;font-size:13px;color:#676861;font-weight:800}.forum-row{padding:18px 12px;border-bottom:1px solid var(--line);min-height:76px}.forum-row:hover{background:#e9e8e2}.forum-row .category{font-size:12px;text-transform:uppercase;margin-bottom:5px;display:block}.forum-title{display:flex;align-items:baseline;gap:8px;line-height:1.45}.forum-title strong{font-size:16px}.comment-count{color:#6d780b;white-space:nowrap;font-weight:900;font-size:14px}.forum-author,.forum-date{font-size:13px;color:#595a52;font-variant-numeric:tabular-nums}.thread-post-meta strong{color:#222}.thread-post-meta time{font-variant-numeric:tabular-nums}.forum-article{padding-bottom:26px}.thread{border-top:2px solid #202020;margin-top:4px}.thread-heading{padding:17px 0 9px;border-bottom:1px solid var(--line)}.thread-heading h3{font-size:17px;margin:0;line-height:1.5}.thread-heading h3 span{margin-left:5px;color:#6b760c}.thread-comment{display:flex;gap:13px;padding:18px 1px;border-bottom:1px solid var(--line)}.comment-avatar{flex:none;width:37px;height:37px;display:grid;place-items:center;background:#e8e7e1;color:#45453f;font-size:13px;font-weight:800}.comment-content{min-width:0;flex:1}.comment-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;line-height:1.4}.comment-meta strong{font-size:14px;color:#1e1e1c}.comment-meta time{font-size:12px;color:#74756e;font-variant-numeric:tabular-nums}.author-mark{font-size:12px;border:1px solid var(--line);padding:1px 5px}.comment-content p{margin:9px 0 0;white-space:pre-line;overflow-wrap:anywhere}.thread-empty{font-size:14px;color:#73746b;margin:15px 0}.schedule-header{border-bottom:2px solid #151515;padding:0 0 21px;margin-bottom:22px}.schedule-header h2{font-size:clamp(26px,3vw,38px);line-height:1.15;letter-spacing:-.045em;margin:8px 0}.schedule-sub{font-size:14px;color:#6d6e66}.weekly-schedule{display:grid;gap:17px}.schedule-day{background:white;border:1px solid var(--line)}.schedule-day header{background:#191919;color:white;display:flex;justify-content:space-between;align-items:center;gap:13px;padding:14px 19px}.schedule-day h3{font-size:17px;line-height:1.3;margin:0;font-weight:800}.schedule-day header span{font-size:11px;letter-spacing:.1em;color:var(--accent);white-space:nowrap}.schedule-time-row{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:13px 19px;border-bottom:1px solid var(--line);align-items:center}.schedule-time-row:last-child{border:0}.schedule-time-row time{font-size:14px;font-weight:800;font-variant-numeric:tabular-nums}.schedule-time-row div{font-size:15px}.pin{letter-spacing:.16em}
+@media(max-width:720px){.career-row{grid-template-columns:77px minmax(0,1fr);gap:13px;padding:15px 12px}.career-row strong{font-size:14px}.career-date{font-size:13px}.archive-stats>div{padding:12px 9px}.archive-stats b{font-size:34px}.forum-columns{display:none}.forum-row{grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;padding:15px 5px;align-items:baseline}.forum-row>div{grid-column:1/-1}.forum-title strong{font-size:15px}.forum-author{grid-column:1}.forum-date{text-align:right;font-size:12px}.forum-article .articlebody{padding:22px 0 30px}.thread-comment{gap:10px}.comment-avatar{width:32px;height:32px}.comment-meta{gap:5px 10px}.schedule-time-row{grid-template-columns:105px minmax(0,1fr);padding:12px 12px;gap:12px}.schedule-time-row time{font-size:12px}.schedule-time-row div{font-size:14px}.schedule-day header{padding:13px 12px}.schedule-day h3{font-size:15px}.schedule-day header span{font-size:10px}.home-updates .list-row{grid-template-columns:90px 1fr 12px}}
+
+/* Editorial updates, sentence-conscious reading rhythm, and schedule navigation */
+.prose,.articlebody{white-space:pre-line;overflow-wrap:anywhere;line-height:1.95}
+.person-body.single{grid-template-columns:minmax(0,1fr);max-width:960px}
+.person-body .prose{margin-top:0}
+.news-row{grid-template-columns:100px minmax(0,1fr) 112px 25px;padding:22px 12px;align-items:start}
+.news-row strong{font-size:19px;line-height:1.4;letter-spacing:-.025em}
+.news-deck{display:block;color:#65665f;font-size:14px;line-height:1.55;margin:6px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.news-row .date{padding-top:3px;font-variant-numeric:tabular-nums;text-align:right}
+.news-row .category{padding-top:4px}
+.news-row .status{font-size:19px;line-height:1.2}
+.article-profile-link{margin-left:8px;margin-top:8px}
+.article .articlebody{line-height:2}
+.schedule-tabs{margin:0 0 20px}
+.schedule-tabs .tab{display:block;line-height:1.4}
+.record-division{display:block;font-size:12px;color:#777;margin-top:3px}
+@media(max-width:720px){.news-row{grid-template-columns:1fr auto;gap:7px 10px;padding:18px 4px}.news-row .category{grid-row:1;grid-column:1}.news-row .date{grid-row:1;grid-column:2;padding-top:4px}.news-row>div{grid-row:2;grid-column:1/-1}.news-row strong{font-size:16px}.news-row .status{display:none}.news-deck{font-size:13px}.article-profile-link{margin-left:0}.schedule-tabs .tab{flex:1;text-align:center}}
+html[lang="ko"] .article h2,html[lang="ko"] .board-row strong,html[lang="ko"] .list-row b{word-break:keep-all;overflow-wrap:anywhere}
+.article h2{text-wrap:balance}
+
+/* Team free board: familiar forum structure and indented replies */
+.free-board-tabs{margin:0 0 18px}
+.nested-reply{margin-left:50px;padding-left:14px;border-left:2px solid #d5d4cd}
+.reply-label{font-size:12px;color:#73746e;overflow-wrap:anywhere}
+@media(max-width:720px){.nested-reply{margin-left:26px;padding-left:10px}.free-board-tabs{margin-bottom:15px}.free-board-tabs .tab{padding:9px 11px}}
+.footer-top{border-bottom:0;padding-bottom:0}
+.footer{padding-bottom:45px}
+.about-project-link{margin-top:26px;text-align:right;color:#777}
+.about-project-link .text-link{font-size:12px}
+
+</style></head>
+<body><a class="skip" href="#main">본문으로 이동</a><div id="app"></div><noscript>이 사이트를 이용하려면 JavaScript가 필요합니다. Please enable JavaScript.</noscript><script>
+// Bilingual Team Black fan archive data. See project notes for provenance.
+const TB = {
+  "people": [
+    {
+      "id": "jaekyung",
+      "name": [
+        "주재경",
+        "Joo Jaekyung"
+      ],
+      "initials": "JJ",
+      "group": "fighters",
+      "role": [
+        "관장 · 프로 선수",
+        "Head of gym · Professional fighter"
+      ],
+      "detail": [
+        "라이트헤비급",
+        "Light heavyweight"
+      ],
+      "age": 27,
+      "height": 193,
+      "weight": 90,
+      "nick": "THE EMPEROR",
+      "bio": [
+        "팀블랙 관장 겸 라이트헤비급 프로 선수. MFC에서 THE EMPEROR라는 링네임으로 활동 중. 선수단 훈련 및 대회 준비에 집중하며 일반 회원 대상 정규 수업은 진행하지 않음.",
+        "Head of Team Black and professional light heavyweight fighter. Competes in MFC under the ring name THE EMPEROR. Focuses on team training and competition preparation; does not conduct regular member classes."
+      ],
+      "link": "dan",
+      "career": [
+        {
+          "when": "2026.02",
+          "title": [
+            "2025 올해의 체육인상 수상",
+            "2025 Sports Personality of the Year"
+          ],
+          "origin": "fan-created"
+        },
+        {
+          "when": "2025.12",
+          "title": [
+            "MFC 396 · 백준민전 1라운드 KO 승",
+            "MFC 396 · First-round KO over Baek Junmin"
+          ],
+          "origin": "provided"
+        },
+        {
+          "when": "2025.06",
+          "title": [
+            "MFC 293 · 도미니크 힐전 4라운드 KO 승",
+            "MFC 293 · Fourth-round KO over Dominique Hill"
+          ],
+          "origin": "provided"
+        }
+      ]
+    },
+    {
+      "id": "yungu",
+      "name": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "initials": "HY",
+      "group": "fighters",
+      "role": [
+        "아마추어 선수",
+        "Amateur fighter"
+      ],
+      "detail": [
+        "밴텀급",
+        "Bantamweight"
+      ],
+      "bio": [
+        "밴텀급 아마추어 선수로 국내 아마추어 리그에서 실전 경험을 쌓고 있습니다. 선수단 훈련과 일반 회원 기초 수업 보조를 병행합니다.",
+        "An amateur bantamweight fighter gaining competitive experience on the domestic circuit. He trains with the team and assists with foundational member classes."
+      ],
+      "career": [
+        {
+          "when": "2025.11",
+          "title": [
+            "KFL 챌린저스 · 밴텀급 아마추어 매치 승",
+            "KFL Challengers · Bantamweight amateur bout win"
+          ],
+          "origin": "fan-created"
+        },
+        {
+          "when": "2025.05",
+          "title": [
+            "서울 MMA 루키 리그 · 밴텀급 우승",
+            "Seoul MMA Rookie League · Bantamweight winner"
+          ],
+          "origin": "fan-created"
+        }
+      ]
+    },
+    {
+      "id": "daehyun",
+      "name": [
+        "오대현",
+        "Oh Daehyun"
+      ],
+      "initials": "OD",
+      "group": "fighters",
+      "role": [
+        "소속 선수",
+        "Team athlete"
+      ],
+      "detail": [
+        "주짓수 퍼플 벨트",
+        "BJJ purple belt"
+      ],
+      "bio": [
+        "브라질리언 주짓수 퍼플 벨트로 선수단 그래플링 훈련에 참여하고 있습니다. 국내 주짓수 및 그래플링 대회에 꾸준히 출전하고 있습니다.",
+        "A Brazilian jiu-jitsu purple belt who participates in team grappling sessions. He competes regularly in domestic jiu-jitsu and grappling tournaments."
+      ],
+      "career": [
+        {
+          "when": "2025.09",
+          "title": [
+            "코리아 그래플링 오픈 · 퍼플 벨트 체급 은메달",
+            "Korea Grappling Open · Purple belt weight division silver"
+          ],
+          "origin": "fan-created"
+        },
+        {
+          "when": "2024.11",
+          "title": [
+            "서울 주짓수 오픈 · 퍼플 벨트 체급 동메달",
+            "Seoul Jiu-Jitsu Open · Purple belt weight division bronze"
+          ],
+          "origin": "fan-created"
+        }
+      ]
+    },
+    {
+      "id": "changmin",
+      "name": [
+        "김창민",
+        "Kim Changmin"
+      ],
+      "initials": "KC",
+      "group": "fighters",
+      "role": [
+        "소속 선수",
+        "Team athlete"
+      ],
+      "detail": [
+        "국내대회 랭커",
+        "Domestic ranked fighter"
+      ],
+      "bio": [
+        "국내 프로 MMA 리그에서 활동하는 랭커입니다. 팀블랙의 선수단 훈련에 참여하며 국내 랭킹 매치에 출전하고 있습니다.",
+        "A ranked professional athlete on the domestic MMA circuit. He trains with the Team Black roster and competes in domestic ranked bouts."
+      ],
+      "career": [
+        {
+          "when": "2025.10",
+          "title": [
+            "KFL 42 · 랭킹 매치 판정승",
+            "KFL 42 · Ranked bout decision win"
+          ],
+          "origin": "fan-created"
+        },
+        {
+          "when": "2025.04",
+          "title": [
+            "KFL 38 · 프로 매치 TKO 승",
+            "KFL 38 · Professional bout TKO win"
+          ],
+          "origin": "fan-created"
+        }
+      ]
+    },
+    {
+      "id": "junbeom",
+      "name": [
+        "곽준범",
+        "Kwak Junbeom"
+      ],
+      "initials": "KJ",
+      "group": "fighters",
+      "role": [
+        "소속 선수",
+        "Team athlete"
+      ],
+      "detail": [
+        "유도 → MMA",
+        "Judo → MMA"
+      ],
+      "bio": [
+        "유도 선수 출신으로 종합격투기로 전향했습니다. 현재 팀블랙에서 타격과 그래플링을 병행하며 국내 MMA 무대에 출전하고 있습니다.",
+        "Former judo competitor who transitioned to MMA. He now trains in striking and grappling at Team Black and competes on the domestic circuit."
+      ],
+      "career": [
+        {
+          "when": "2025.06",
+          "title": [
+            "KFL 39 · 프로 매치 서브미션 승",
+            "KFL 39 · Professional bout submission win"
+          ],
+          "origin": "fan-created"
+        },
+        {
+          "when": "2022.05",
+          "title": [
+            "전국 체급별 유도 선수권 · 일반부 동메달",
+            "National Judo Weight-Class Championships · Senior bronze"
+          ],
+          "origin": "fan-created"
+        }
+      ]
+    },
+    {
+      "id": "namwook",
+      "name": [
+        "박남욱",
+        "Park Namwook"
+      ],
+      "initials": "PN",
+      "group": "staff",
+      "role": [
+        "코치 · 선수단 매니저",
+        "Coach · Team manager"
+      ],
+      "detail": [
+        "레슬링 국가대표 출신",
+        "Former national wrestling athlete"
+      ],
+      "bio": [
+        "레슬링 국가대표 출신으로 이전에는 종합격투기 체육관에서 관장 겸 코치로 근무했습니다. 팀블랙에서는 레슬링 및 테이크다운을 지도하며 선수단 운영과 주재경 선수의 매니지먼트를 담당합니다. 대회 출전, 외부 일정, 일반 회원 수업을 조율합니다.",
+        "A former national-level wrestler who previously headed and coached an MMA gym. He oversees wrestling and takedown training, team operations and Joo Jaekyung’s management. He coordinates competitions, external appearances and member classes."
+      ],
+      "career": [
+        {
+          "when": "CURRENT",
+          "title": [
+            "팀블랙 선수단 운영 · 주재경 선수 매니저",
+            "Team Black operations · Joo Jaekyung’s manager"
+          ],
+          "origin": "secondary reference"
+        },
+        {
+          "when": "PREVIOUS",
+          "title": [
+            "레슬링 국가대표 선수",
+            "National wrestling team athlete"
+          ],
+          "origin": "secondary reference"
+        },
+        {
+          "when": "PREVIOUS",
+          "title": [
+            "전 종합격투기 체육관 관장 겸 코치",
+            "Former head of gym & MMA coach"
+          ],
+          "origin": "provided"
+        },
+        {
+          "when": "2015",
+          "title": [
+            "전국 레슬링 선수권대회 · 일반부 자유형 은메달",
+            "National Wrestling Championships · Senior freestyle silver"
+          ],
+          "origin": "fan-created"
+        },
+        {
+          "when": "2013",
+          "title": [
+            "회장기 전국레슬링대회 · 일반부 자유형 동메달",
+            "President’s Cup National Wrestling Tournament · Senior freestyle bronze"
+          ],
+          "origin": "fan-created"
+        }
+      ]
+    },
+    {
+      "id": "joseph",
+      "name": [
+        "정요셉",
+        "Jung Joseph"
+      ],
+      "initials": "JJ",
+      "group": "staff",
+      "role": [
+        "코치",
+        "Coach"
+      ],
+      "detail": [
+        "국내대회 챔피언 출신",
+        "Former domestic champion"
+      ],
+      "bio": [
+        "국내 종합격투기 대회 챔피언 출신 코치입니다. 프로 선수 경험을 바탕으로 MMA 기술 훈련, 스파링 및 시합 준비를 지도합니다. 주재경 선수의 주요 스파링 파트너로 선수단 합동 훈련을 이끌고 있습니다.",
+        "A former domestic MMA champion who coaches technical training, sparring and fight preparation. Drawing on professional experience, he leads team training sessions. He is also one of Joo Jaekyung’s main sparring partners."
+      ],
+      "career": [
+        {
+          "when": "2019",
+          "title": [
+            "KFL 챔피언십 · 국내 타이틀 획득",
+            "KFL Championship · Domestic title winner"
+          ],
+          "origin": "fan-created"
+        },
+        {
+          "when": "2020",
+          "title": [
+            "KFL 챔피언십 · 1차 타이틀 방어 성공",
+            "KFL Championship · Successful first title defense"
+          ],
+          "origin": "fan-created"
+        }
+      ]
+    },
+    {
+      "id": "dan",
+      "name": [
+        "김단",
+        "Kim Dan"
+      ],
+      "initials": "KD",
+      "group": "staff",
+      "role": [
+        "전담 물리치료사",
+        "Dedicated physical therapist"
+      ],
+      "detail": [
+        "스포츠 재활 · 의료지원",
+        "Sports rehabilitation · Medical support"
+      ],
+      "age": 31,
+      "bio": [
+        "대형병원 물리치료사 출신. 현재 주재경 선수의 전담 물리치료, 스포츠 재활 및 컨디션 관리 담당. 훈련 전후 선수의 상태를 확인하고 치료 기록과 회복 일정을 관리함.",
+        "Former physical therapist at a major hospital. Responsible for Joo Jaekyung’s dedicated physical therapy, sports rehabilitation and recovery support. Monitors the athlete’s condition around training and maintains treatment records and recovery schedules."
+      ],
+      "link": "jaekyung",
+      "career": [
+        {
+          "when": "PREVIOUS",
+          "title": [
+            "대형병원 물리치료사 근무",
+            "Physical therapist at a major hospital"
+          ],
+          "origin": "provided"
+        },
+        {
+          "when": "CURRENT",
+          "title": [
+            "팀블랙 · 주재경 전담 물리치료사",
+            "Team Black · Dedicated therapist to Joo Jaekyung"
+          ],
+          "origin": "provided"
+        }
+      ]
+    }
+  ],
+  "fights": [
+    {
+      "event": 396,
+      "opponent": [
+        "백준민",
+        "Baek Junmin"
+      ],
+      "date": [
+        "2025.12.25",
+        "2025.12.25"
+      ],
+      "result": "WIN",
+      "method": "KO",
+      "round": 1,
+      "body": [
+        "MFC 396 백준민과의 재경기에서 1라운드 KO 승리를 기록했습니다.",
+        "Joo Jaekyung defeated Baek Junmin by first-round knockout in their rematch at MFC 396."
+      ],
+      "related": 298,
+      "origin": "provided result; date fan-created except month/day of MFC396"
+    },
+    {
+      "event": 371,
+      "opponent": [
+        "아르노 가브리엘",
+        "Arnaud Gabriel"
+      ],
+      "date": [
+        "2025.10.11",
+        "2025.10.11"
+      ],
+      "result": "WIN",
+      "method": "KO",
+      "round": 2,
+      "body": [
+        "출전 정지 기간 이후 복귀전에서 아르노 가브리엘을 상대로 2라운드 KO 승리를 거뒀습니다.",
+        "On his return from suspension, Joo defeated Arnaud Gabriel by second-round knockout."
+      ],
+      "origin": "provided result; date fan-created except month/day of MFC396"
+    },
+    {
+      "event": 298,
+      "opponent": [
+        "백준민",
+        "Baek Junmin"
+      ],
+      "date": [
+        "2025.07.05",
+        "2025.07.05"
+      ],
+      "result": "LOSS",
+      "method": "DQ",
+      "round": 5,
+      "body": [
+        "타이틀 10차 방어전. 5라운드 종료 시 최초 판정은 무승부였으나 경기 이후 발생한 선수 간 충돌로 최종 실격패 처리되었습니다. 90일간 출전 정지 처분을 받았으며 이후 왼쪽 어깨 수술 및 재활을 진행했습니다. 당시 발목 화상 및 어깨 부상이 있었습니다.",
+        "The tenth title defense bout went the full five rounds and was initially ruled a draw. A post-bout altercation resulted in a disqualification loss and a 90-day suspension. Joo underwent left shoulder surgery and rehabilitation; he had also sustained an ankle burn."
+      ],
+      "related": 396,
+      "origin": "provided result; date fan-created except month/day of MFC396"
+    },
+    {
+      "event": 293,
+      "opponent": [
+        "도미니크 힐",
+        "Dominique Hill"
+      ],
+      "date": [
+        "2025.06.07",
+        "2025.06.07"
+      ],
+      "result": "WIN",
+      "method": "KO",
+      "round": 4,
+      "body": [
+        "주재경 선수는 미들급 챔피언 도미니크 힐을 상대로 미들급 매치에 출전했습니다. 4라운드에서 KO 승리를 기록하며 체급을 내린 경기에서도 경쟁력을 입증했습니다.",
+        "Joo Jaekyung moved down to middleweight to face reigning middleweight champion Dominique Hill. He secured a fourth-round knockout, demonstrating his competitiveness in a lower division."
+      ],
+      "origin": "provided result and round; exact method and calendar date fan-created",
+      "division": "MIDDLEWEIGHT"
+    },
+    {
+      "event": 272,
+      "opponent": [
+        "랜디 부커",
+        "Randy Booker"
+      ],
+      "date": [
+        "2025.04.12",
+        "2025.04.12"
+      ],
+      "result": "WIN",
+      "method": "KO",
+      "round": 3,
+      "body": [
+        "미들급에서 라이트헤비급으로 올라온 랜디 부커와 맞붙었습니다. 3라운드 KO로 경기를 마무리했습니다.",
+        "Joo faced Randy Booker, who had moved up from middleweight to light heavyweight. The bout ended with a third-round knockout victory."
+      ],
+      "origin": "provided winner; specific date, method and round fan-created",
+      "division": "LIGHT HEAVYWEIGHT"
+    },
+    {
+      "event": 260,
+      "date": [
+        "2024.12.14",
+        "2024.12.14"
+      ],
+      "opponent": [
+        "루카스 모레노",
+        "Lucas Moreno"
+      ],
+      "result": "WIN",
+      "method": "TKO",
+      "round": 3,
+      "body": [
+        "루카스 모레노와의 경기에서 3라운드 TKO 승리를 기록했습니다.",
+        "Joo defeated Lucas Moreno by round 3 technical knockout."
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "event": 247,
+      "date": [
+        "2024.09.07",
+        "2024.09.07"
+      ],
+      "opponent": [
+        "예고르 볼코프",
+        "Yegor Volkov"
+      ],
+      "result": "WIN",
+      "method": "KO",
+      "round": 2,
+      "body": [
+        "예고르 볼코프와의 경기에서 2라운드 KO 승리를 기록했습니다.",
+        "Joo defeated Yegor Volkov by round 2 knockout."
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "event": 235,
+      "date": [
+        "2024.05.18",
+        "2024.05.18"
+      ],
+      "opponent": [
+        "마테오 라우리",
+        "Matteo Lauri"
+      ],
+      "result": "WIN",
+      "method": "SUB",
+      "round": 3,
+      "body": [
+        "마테오 라우리와의 경기에서 3라운드 서브미션 승리를 기록했습니다.",
+        "Joo defeated Matteo Lauri by round 3 submission."
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "event": 219,
+      "date": [
+        "2024.02.17",
+        "2024.02.17"
+      ],
+      "opponent": [
+        "네이선 콜드웰",
+        "Nathan Caldwell"
+      ],
+      "result": "WIN",
+      "method": "TKO",
+      "round": 2,
+      "body": [
+        "네이선 콜드웰와의 경기에서 2라운드 TKO 승리를 기록했습니다.",
+        "Joo defeated Nathan Caldwell by round 2 technical knockout."
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "event": 205,
+      "date": [
+        "2023.10.14",
+        "2023.10.14"
+      ],
+      "opponent": [
+        "알렉세이 로마노프",
+        "Alexei Romanov"
+      ],
+      "result": "WIN",
+      "method": "DEC",
+      "round": 5,
+      "body": [
+        "알렉세이 로마노프와의 5라운드 경기에서 만장일치 판정승을 거뒀습니다.",
+        "Joo defeated Alexei Romanov by unanimous decision after five rounds."
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "event": 191,
+      "date": [
+        "2023.06.17",
+        "2023.06.17"
+      ],
+      "opponent": [
+        "다리오 베르너",
+        "Dario Werner"
+      ],
+      "result": "WIN",
+      "method": "KO",
+      "round": 3,
+      "body": [
+        "다리오 베르너와의 경기에서 3라운드 KO 승리를 기록했습니다.",
+        "Joo defeated Dario Werner by round 3 knockout."
+      ],
+      "origin": "fan-created"
+    }
+  ],
+  "news": [
+    {
+      "id": "model",
+      "date": [
+        "2026.02.23",
+        "2026.02.23"
+      ],
+      "cat": "media",
+      "person": "jaekyung",
+      "title": [
+        "주재경, 스포츠웨어 브랜드 전속 모델 계약 체결",
+        "Joo Jaekyung signs exclusive sportswear endorsement"
+      ],
+      "body": [
+        "팀블랙 소속 주재경 선수가 스포츠웨어 브랜드와 전속 모델 계약을 체결했습니다. 이번 계약을 통해 트레이닝웨어 캠페인과 시즌 화보 등 다양한 홍보 활동에 참여할 예정입니다. 첫 캠페인은 상반기 공개 예정이며, 브랜드 및 세부 일정은 추후 안내됩니다. 광고 촬영 일정은 선수의 훈련과 경기 준비에 지장이 없도록 조율합니다.",
+        "Team Black athlete Joo Jaekyung has signed an exclusive endorsement agreement with a sportswear brand. He will participate in training apparel campaigns and seasonal editorial shoots. The first campaign is scheduled for the first half of the year, with brand and release details to follow. Production schedules will be coordinated around training and competition."
+      ]
+    },
+    {
+      "id": "sports-award",
+      "date": [
+        "2026.02.07",
+        "2026.02.07"
+      ],
+      "cat": "honors",
+      "person": "jaekyung",
+      "title": [
+        "주재경, 2025 올해의 체육인상 수상",
+        "Joo Jaekyung named 2025 Sports Personality of the Year"
+      ],
+      "body": [
+        "주재경 선수가 2025년도 올해의 체육인상 시상식에서 격투 스포츠 부문 수상자로 선정됐습니다. 국제 무대에서의 경기 성과와 국내 종합격투기 인지도 향상에 기여한 공로를 인정받았습니다. 팀블랙은 앞으로도 소속 선수들이 국내외 무대에서 활약할 수 있도록 지원하겠습니다.",
+        "Joo Jaekyung has received the combat sports award at the 2025 Sports Personality of the Year ceremony. The award recognizes his international competitive achievements and contribution to the visibility of MMA in Korea. Team Black will continue supporting athletes on domestic and international stages."
+      ]
+    },
+    {
+      "id": "n396",
+      "date": [
+        "2025.12.25",
+        "2025.12.25"
+      ],
+      "cat": "match",
+      "title": [
+        "MFC 396 | 주재경, 백준민과의 재경기서 1라운드 KO 승",
+        "MFC 396 | Joo wins Baek rematch by first-round KO"
+      ],
+      "body": [
+        "주재경 선수가 25일 열린 MFC 396 라이트헤비급 경기에서 백준민을 상대로 1라운드 KO 승리를 거뒀습니다. 지난 7월 MFC 298 이후 약 6개월 만에 성사된 재경기에서 승부를 결정지었습니다. 선수는 경기 후 회복 일정을 소화하며 차기 출전 준비에 들어갈 예정입니다. 팀블랙 선수단에 보내주신 응원에 감사드립니다.",
+        "Joo Jaekyung secured a first-round knockout over Baek Junmin in the light heavyweight bout at MFC 396 on December 25. The rematch followed their previous meeting in July by nearly six months. Joo will complete his post-fight recovery schedule before preparing for his next appearance. Team Black thanks everyone for their support."
+      ],
+      "fight": 396,
+      "person": "jaekyung"
+    },
+    {
+      "id": "shoot",
+      "date": [
+        "2025.11.25",
+        "2025.11.25"
+      ],
+      "cat": "media",
+      "person": "jaekyung",
+      "title": [
+        "주재경, 스포츠 매거진 12월호 화보 촬영 참여",
+        "Joo Jaekyung takes part in December sports editorial"
+      ],
+      "body": [
+        "주재경 선수가 스포츠 매거진 12월호 특집 화보 촬영을 마쳤습니다. 이번 촬영은 프로 선수의 일상과 트레이닝을 주제로 진행됐으며, 인터뷰와 함께 12월 중 공개될 예정입니다. 선수는 외부 일정 이후 MFC 396 준비를 위한 정규 훈련에 복귀했습니다.",
+        "Joo Jaekyung has completed an editorial shoot for the December issue of a sports magazine. The feature explores a professional fighter’s daily life and training and will be released alongside an interview in December. Joo returned to regular training for MFC 396 following the shoot."
+      ]
+    },
+    {
+      "id": "yungu-challengers",
+      "date": [
+        "2025.11.16",
+        "2025.11.16"
+      ],
+      "cat": "match",
+      "person": "yungu",
+      "title": [
+        "황윤구, KFL 챌린저스 밴텀급 매치 승리",
+        "Hwang Yungu wins KFL Challengers bantamweight bout"
+      ],
+      "body": [
+        "팀블랙 소속 아마추어 선수 황윤구가 16일 KFL 챌린저스 밴텀급 경기에서 판정승을 거뒀습니다. 지난 5월 서울 MMA 루키 리그 우승 이후 이어진 출전에서 다시 승리를 추가했습니다. 황윤구 선수는 회복 기간을 거친 뒤 선수단 훈련에 합류할 예정입니다.",
+        "Team Black amateur Hwang Yungu won his bantamweight bout by decision at KFL Challengers on November 16. The result follows his victory at the Seoul MMA Rookie League in May. Hwang will rejoin team training following recovery."
+      ]
+    },
+    {
+      "id": "changmin-kfl42",
+      "date": [
+        "2025.10.26",
+        "2025.10.26"
+      ],
+      "cat": "match",
+      "person": "changmin",
+      "title": [
+        "김창민, KFL 42 랭킹 매치 판정승",
+        "Kim Changmin takes decision win at KFL 42"
+      ],
+      "body": [
+        "김창민 선수가 KFL 42에서 열린 국내 프로 랭킹 매치를 심판 전원일치 판정승으로 마무리했습니다. 올해 4월 KFL 38 승리에 이어 시즌 두 번째 승리를 기록했습니다. 경기 후 의료진의 확인을 거쳐 선수단 훈련에 복귀할 예정입니다.",
+        "Kim Changmin won his domestic professional ranked bout at KFL 42 by unanimous decision. This marks his second win of the season following KFL 38 in April. He will return to team training after a post-fight medical assessment."
+      ]
+    },
+    {
+      "id": "n371",
+      "date": [
+        "2025.10.11",
+        "2025.10.11"
+      ],
+      "cat": "match",
+      "title": [
+        "MFC 371 | 주재경, 아르노 가브리엘 꺾고 복귀전 승리",
+        "MFC 371 | Joo defeats Arnaud Gabriel on return"
+      ],
+      "body": [
+        "주재경 선수가 11일 열린 MFC 371에서 아르노 가브리엘을 상대로 2라운드 KO 승리를 거뒀습니다. 출전 정지 기간 중 어깨 수술과 재활을 마친 뒤 치른 첫 공식 경기입니다. 복귀를 준비해 온 선수단과 코치진은 경기 후 회복 및 향후 훈련 일정에 집중할 예정입니다.",
+        "Joo Jaekyung defeated Arnaud Gabriel by second-round knockout at MFC 371 on October 11. It was his first official bout following his suspension, shoulder surgery and rehabilitation. The team and coaching staff will now focus on recovery and upcoming training commitments."
+      ],
+      "fight": 371,
+      "person": "jaekyung"
+    },
+    {
+      "id": "daehyun-open",
+      "date": [
+        "2025.09.14",
+        "2025.09.14"
+      ],
+      "cat": "match",
+      "person": "daehyun",
+      "title": [
+        "오대현, 코리아 그래플링 오픈 은메달 획득",
+        "Oh Daehyun claims silver at Korea Grappling Open"
+      ],
+      "body": [
+        "오대현 선수가 코리아 그래플링 오픈 퍼플 벨트 체급 부문에서 은메달을 획득했습니다. 예선과 준결승을 통과해 결승에 진출한 오대현은 이번 대회를 2위로 마무리했습니다. 지난해 서울 주짓수 오픈에 이어 국내 그래플링 대회 입상 경력을 추가했습니다.",
+        "Oh Daehyun earned silver in the purple belt weight division at the Korea Grappling Open. After advancing through the preliminary rounds and semifinals, he finished runner-up. The result adds to his previous podium finish at the Seoul Jiu-Jitsu Open."
+      ]
+    },
+    {
+      "id": "n298",
+      "date": [
+        "2025.07.05",
+        "2025.07.05"
+      ],
+      "cat": "match",
+      "title": [
+        "MFC 298 | 주재경 경기 결과 및 향후 일정 안내",
+        "MFC 298 | Joo’s bout result and schedule update"
+      ],
+      "body": [
+        "MFC 298에서 열린 주재경 선수의 10차 타이틀 방어전은 5라운드 종료 후 무승부로 판정됐으나 경기 종료 후 발생한 상황으로 최종 결과가 실격패로 변경됐습니다. 주재경 선수에게는 90일간 출전 정지 처분이 내려졌습니다. 해당 기간에는 어깨 치료 및 재활을 진행하며 향후 출전 일정은 확정되는 대로 안내하겠습니다.",
+        "Joo Jaekyung’s tenth title defense bout at MFC 298 was initially ruled a draw after five rounds, but the official result was subsequently changed to a disqualification loss following a post-bout incident. Joo received a 90-day suspension. He will focus on shoulder treatment and rehabilitation during this period, with his next appearance to be announced once confirmed."
+      ],
+      "fight": 298,
+      "person": "jaekyung"
+    },
+    {
+      "id": "donation",
+      "date": [
+        "2025.06.21",
+        "2025.06.21"
+      ],
+      "cat": "community",
+      "person": "jaekyung",
+      "title": [
+        "주재경, 생일 맞아 학대 피해 아동 지원에 10억 원 기부",
+        "Joo Jaekyung donates ₩1 billion to support children affected by abuse"
+      ],
+      "body": [
+        "주재경 선수가 6월 21일 생일을 맞아 아동학대 예방과 피해 아동 보호를 위한 지원 사업에 10억 원을 기부했습니다. 기부금은 학대 피해 아동의 안전한 생활환경 마련과 심리적 회복, 일상 복귀를 돕는 사업에 사용될 예정입니다. 이번 기부는 주재경 선수 개인 명의로 진행됐습니다. 팀블랙은 선수의 사회공헌 활동을 지속적으로 지원할 예정입니다.",
+        "To mark his birthday on June 21, Joo Jaekyung donated KRW 1 billion to child abuse prevention and protection programs. The funds will support safe living environments, psychological recovery, and the return to everyday life for children affected by abuse. The donation was made in Joo’s own name. Team Black will continue supporting his community initiatives."
+      ]
+    },
+    {
+      "id": "junbeom-kfl39",
+      "date": [
+        "2025.06.15",
+        "2025.06.15"
+      ],
+      "cat": "match",
+      "person": "junbeom",
+      "title": [
+        "곽준범, KFL 39 프로 매치 서브미션 승",
+        "Kwak Junbeom earns submission win at KFL 39"
+      ],
+      "body": [
+        "유도 선수 출신 곽준범이 KFL 39 프로 매치에서 서브미션 승리를 기록했습니다. 종합격투기로 전향한 뒤 쌓아 온 경기 경험을 바탕으로 국내 무대에서 성과를 이어가고 있습니다. 팀블랙 코치진은 다음 대회를 대비한 훈련 일정을 조율할 예정입니다.",
+        "Former judo athlete Kwak Junbeom earned a submission victory in a professional bout at KFL 39. He continues to build results on the domestic circuit after transitioning to MMA. Team Black’s coaches will coordinate training for his next competition."
+      ]
+    },
+    {
+      "id": "n293",
+      "date": [
+        "2025.06.07",
+        "2025.06.07"
+      ],
+      "cat": "match",
+      "title": [
+        "MFC 293 | 주재경, 미들급 챔피언 도미니크 힐 제압",
+        "MFC 293 | Joo defeats middleweight champion Dominique Hill"
+      ],
+      "body": [
+        "주재경 선수가 7일 열린 MFC 293에서 미들급 현 챔피언 도미니크 힐을 상대로 4라운드 KO 승리를 거뒀습니다. 라이트헤비급에서 활약해 온 주재경은 이번 경기를 위해 미들급으로 체급을 낮췄습니다. 정상급 상대를 꺾으며 다른 체급에서도 여전히 건재한 경기력을 보여줬습니다. 팀블랙은 경기 후 회복을 거쳐 차기 라이트헤비급 일정에 대비할 예정입니다.",
+        "Joo Jaekyung knocked out reigning middleweight champion Dominique Hill in the fourth round at MFC 293 on June 7. Joo, who normally competes at light heavyweight, moved down a division for the bout. His victory over a top-level opponent demonstrated that he remains competitive at a lower weight. Team Black will prepare for his upcoming light heavyweight schedule after recovery."
+      ],
+      "fight": 293,
+      "person": "jaekyung"
+    },
+    {
+      "id": "yungu-rookie",
+      "date": [
+        "2025.05.18",
+        "2025.05.18"
+      ],
+      "cat": "match",
+      "person": "yungu",
+      "title": [
+        "황윤구, 서울 MMA 루키 리그 밴텀급 우승",
+        "Hwang Yungu wins Seoul MMA Rookie League bantamweight division"
+      ],
+      "body": [
+        "황윤구 선수가 서울 MMA 루키 리그 밴텀급에서 우승했습니다. 아마추어 선수 육성을 위한 이번 대회에서 팀블랙 소속으로 출전해 좋은 성과를 거뒀습니다. 향후 아마추어 리그 출전을 이어가며 실전 경험을 쌓을 예정입니다.",
+        "Hwang Yungu won the bantamweight division of the Seoul MMA Rookie League. Representing Team Black at the amateur development competition, he delivered a strong result. Hwang will continue gaining experience on the amateur circuit."
+      ]
+    },
+    {
+      "id": "changmin-kfl38",
+      "date": [
+        "2025.04.27",
+        "2025.04.27"
+      ],
+      "cat": "match",
+      "person": "changmin",
+      "title": [
+        "김창민, KFL 38 프로 매치 TKO 승",
+        "Kim Changmin records TKO win at KFL 38"
+      ],
+      "body": [
+        "김창민 선수가 KFL 38 프로 매치에서 TKO 승리를 기록했습니다. 팀블랙 소속으로 시즌 첫 국내 대회 출전을 성공적으로 마쳤습니다. 추후 랭킹 매치 일정이 확정되면 안내하겠습니다.",
+        "Kim Changmin earned a TKO victory in his professional bout at KFL 38. He completed his first domestic competition appearance of the season successfully. Details of his next ranked bout will be announced once confirmed."
+      ]
+    },
+    {
+      "id": "n272",
+      "date": [
+        "2025.04.12",
+        "2025.04.12"
+      ],
+      "cat": "match",
+      "title": [
+        "MFC 272 | 주재경, 랜디 부커 상대 3라운드 KO",
+        "MFC 272 | Joo stops Randy Booker in round three"
+      ],
+      "body": [
+        "주재경 선수가 12일 MFC 272에서 랜디 부커를 상대로 3라운드 KO 승리를 거뒀습니다. 미들급에서 라이트헤비급으로 올라온 부커와의 맞대결에서 주재경은 승리를 추가했습니다. 선수단은 귀국 후 정기 훈련과 차기 대회 준비를 재개할 예정입니다.",
+        "Joo Jaekyung earned a third-round knockout victory over Randy Booker at MFC 272 on April 12. Booker had moved up from middleweight to light heavyweight for the bout. The team will resume regular training and preparation for the next event upon its return."
+      ],
+      "fight": 272,
+      "person": "jaekyung"
+    },
+    {
+      "id": "rookie-session",
+      "date": [
+        "2025.03.22",
+        "2025.03.22"
+      ],
+      "cat": "team",
+      "person": null,
+      "title": [
+        "팀블랙, 아마추어 선수단 합동 훈련 진행",
+        "Team Black holds joint amateur training session"
+      ],
+      "body": [
+        "팀블랙은 22일 아마추어 선수단과 코치진이 참여하는 합동 훈련을 실시했습니다. 박남욱 코치와 정요셉 코치가 기본 기술 점검 및 실전 훈련을 지도했습니다. 선수별 경기 일정에 맞춰 정기적으로 합동 훈련을 이어갈 예정입니다.",
+        "Team Black held a joint training session for amateur athletes and coaching staff on March 22. Coaches Park Namwook and Jung Joseph supervised technical assessments and live practice. Joint sessions will continue in line with athletes’ competition calendars."
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "id": "hours",
+      "date": [
+        "2026.03.01",
+        "2026.03.01"
+      ],
+      "cat": "general",
+      "title": [
+        "일반 회원 시설 및 수업 운영 안내",
+        "Member training and operating hours"
+      ],
+      "body": [
+        "일반 회원 운영시간은 월요일부터 토요일까지 10:00–23:00입니다. 일요일 및 법정공휴일은 휴관합니다. 선수단 훈련 일정은 별도로 관리됩니다.",
+        "General member hours are Monday–Saturday, 10:00–23:00. Closed Sundays and public holidays. Team training schedules are managed separately."
+      ]
+    },
+    {
+      "id": "medical",
+      "date": [
+        "2026.01.28",
+        "2026.01.28"
+      ],
+      "cat": "general",
+      "title": [
+        "선수단 물리치료 일정 정상 운영 안내",
+        "Resumption of regular physical therapy schedules"
+      ],
+      "body": [
+        "담당 물리치료사의 업무 복귀에 따라 정기 치료 및 재활 일정을 정상 운영합니다. 선수단은 기존 담당자와 일정을 협의해 주시기 바랍니다.",
+        "Regular treatment and rehabilitation schedules have resumed following the assigned physical therapist’s return. Athletes should coordinate appointments with their existing staff contact."
+      ]
+    },
+    {
+      "id": "wall-repair",
+      "date": [
+        "2026.01.05",
+        "2026.01.05"
+      ],
+      "cat": "general",
+      "title": [
+        "체육관 외벽 보수 공사 및 출입 동선 안내",
+        "Exterior repair and temporary entrance access"
+      ],
+      "body": [
+        "지난달 발생한 외벽 파손으로 인해 1월 5일부터 1월 10일까지 체육관 외벽 및 출입구 주변 보수 공사를 진행합니다. 공사 기간에는 정문 주변 안전 펜스와 자재가 설치되므로 출입 시 각별히 주의해 주시기 바랍니다. 통제 구간은 이용하지 마시고 현장 안내에 따라 출입해 주세요. 일반 회원 수업 및 선수단 훈련은 정상 운영합니다. 이용에 불편을 드려 죄송합니다.",
+        "Repair work on the gym exterior and entrance area will take place from January 5 to January 10 following damage sustained last month. Safety barriers and materials will be positioned around the main entrance during this period, so please exercise caution. Avoid restricted areas and follow the posted access instructions. Member classes and team training will continue as usual. We apologize for the inconvenience."
+      ]
+    },
+    {
+      "id": "holiday",
+      "date": [
+        "2025.12.20",
+        "2025.12.20"
+      ],
+      "cat": "general",
+      "title": [
+        "연말 공휴일 시설 이용 안내",
+        "Year-end holiday facility hours"
+      ],
+      "body": [
+        "법정공휴일 일반 회원 수업 및 시설 운영은 휴관 원칙에 따릅니다. 선수단은 지도진을 통해 일정을 확인해 주시기 바랍니다.",
+        "Public classes and facility operations follow the holiday closure policy. Team athletes should confirm schedules with the coaching staff."
+      ]
+    },
+    {
+      "id": "return",
+      "date": [
+        "2025.10.06",
+        "2025.10.06"
+      ],
+      "cat": "general",
+      "title": [
+        "MFC 371 원정 기간 중 일반 수업 안내",
+        "Public classes during MFC 371 travel"
+      ],
+      "body": [
+        "선수단 경기 준비 및 원정 일정에 따라 일부 일반 회원 수업 담당자가 변경될 수 있습니다. 기존 등록 회원은 센터 내 안내를 확인해 주세요.",
+        "Some general classes may have substituted instructors during fight preparation and travel. Members should check the in-gym schedule."
+      ]
+    },
+    {
+      "id": "recruit-sep",
+      "date": [
+        "2025.09.01",
+        "2025.09.01"
+      ],
+      "cat": "recruit",
+      "title": [
+        "팀블랙 전담 물리치료사 채용 공고",
+        "Recruitment: dedicated physical therapist"
+      ],
+      "body": null
+    },
+    {
+      "id": "recruit-mar",
+      "date": [
+        "2025.03.01",
+        "2025.03.01"
+      ],
+      "cat": "recruit",
+      "title": [
+        "팀블랙 전담 물리치료사 채용 공고",
+        "Recruitment: dedicated physical therapist"
+      ],
+      "body": null
+    },
+    {
+      "id": "recruit-feb",
+      "date": [
+        "2025.02.01",
+        "2025.02.01"
+      ],
+      "cat": "recruit",
+      "title": [
+        "팀블랙 전담 물리치료사 채용 공고",
+        "Recruitment: dedicated physical therapist"
+      ],
+      "body": null
+    },
+    {
+      "id": "recruit-jan",
+      "date": [
+        "2025.01.01",
+        "2025.01.01"
+      ],
+      "cat": "recruit",
+      "title": [
+        "팀블랙 전담 물리치료사 채용 공고",
+        "Recruitment: dedicated physical therapist"
+      ],
+      "body": null
+    },
+    {
+      "id": "recruit-dec",
+      "date": [
+        "2024.12.01",
+        "2024.12.01"
+      ],
+      "cat": "recruit",
+      "title": [
+        "팀블랙 전담 물리치료사 채용 공고",
+        "Recruitment: dedicated physical therapist"
+      ],
+      "body": null
+    },
+    {
+      "id": "recruit-nov",
+      "date": [
+        "2024.11.01",
+        "2024.11.01"
+      ],
+      "cat": "recruit",
+      "title": [
+        "팀블랙 전담 물리치료사 채용 공고",
+        "Recruitment: dedicated physical therapist"
+      ],
+      "body": null
+    }
+  ],
+  "recruitment": [
+    "담당 업무: 선수 전담 물리치료 및 컨디션 관리, 재활 지원. 지원 자격: 물리치료사 자격 보유자. 스포츠 재활 및 선수 관리 경험자 우대. 근무 형태 및 상세 조건은 면접 시 협의. 본 공고는 마감되었습니다.",
+    "Duties: dedicated athlete physical therapy, conditioning and rehabilitation support. Qualifications: licensed physical therapist; sports rehabilitation experience preferred. Terms to be discussed at interview. Applications are closed."
+  ],
+  "questions": [
+    {
+      "id": "qpt",
+      "date": "2026.03.12",
+      "cat": "recruit",
+      "name": "김**",
+      "title": [
+        "물리치료사 채용 관련 문의드립니다.",
+        "Question about physical therapist recruitment"
+      ],
+      "body": [
+        "이전에는 매월 초 물리치료사 채용 공고가 게시되었던 것으로 알고 있습니다. 최근 공고가 없어 문의드립니다. 올해 추가 채용 계획이 있을까요?",
+        "I remember seeing monthly physical therapist openings. Will there be further recruitment this year?"
+      ],
+      "answer": [
+        "안녕하세요. 팀블랙입니다. 현재 전속 물리치료사가 근무 중이며, 추가 채용 계획은 없습니다. 감사합니다.",
+        "Hello, this is Team Black. A dedicated physical therapist is currently employed. No additional recruitment is planned. Thank you."
+      ]
+    },
+    {
+      "id": "qprivate",
+      "date": "2026.03.08",
+      "cat": "classes",
+      "name": "박**",
+      "title": [
+        "주재경 관장님 개인 PT 문의드립니다.",
+        "Private lessons with Joo Jaekyung"
+      ],
+      "body": [
+        "배우 최희성 님이 주재경 관장님께 개인 지도를 받는다고 들었습니다. 일반 회원도 관장님께 직접 PT를 받을 수 있나요?",
+        "I heard actor Choi Heesung trains privately with Joo. Can a regular member book a session with him?"
+      ],
+      "answer": [
+        "현재 관장의 일반 회원 대상 개인 지도 프로그램은 운영하지 않습니다. 개인 지도 및 수강 문의는 소속 코치진을 통해 안내드립니다.",
+        "The head of the gym does not offer a regular private lesson program for general members. Please refer to the coaching staff for lessons."
+      ]
+    },
+    {
+      "id": "qyouth",
+      "date": "2026.02.26",
+      "cat": "classes",
+      "name": "이**",
+      "title": [
+        "초등학생도 수업을 들을 수 있나요?",
+        "Are classes available for elementary school students?"
+      ],
+      "body": [
+        "초등학교 아이가 격투기를 배우고 싶어 합니다. 유소년 수업이 있나요?",
+        "My elementary school child wants to learn martial arts. Do you offer youth classes?"
+      ],
+      "answer": [
+        "현재 유소년 및 초등부 프로그램은 운영하지 않습니다. 신규 프로그램이 개설될 경우 공지사항을 통해 안내드리겠습니다.",
+        "We do not currently run a youth program. Any new classes will be announced in Notices."
+      ]
+    },
+    {
+      "id": "qyungu",
+      "date": "2026.02.18",
+      "cat": "classes",
+      "name": "정**",
+      "title": [
+        "황윤구 선수님 수업 일정이 궁금합니다.",
+        "Classes taught by Hwang Yungu"
+      ],
+      "body": [
+        "황윤구 선수님이 일반 회원 수업도 진행한다고 들었는데, 언제 들을 수 있을까요?",
+        "When can general members attend a class with Hwang Yungu?"
+      ],
+      "answer": [
+        "황윤구 선수는 아마추어 선수로 활동하며 개인 훈련 일정에 따라 일부 일반 회원 수업을 지원합니다.",
+        "Hwang competes as an amateur and assists with member classes depending on his own training schedule."
+      ]
+    },
+    {
+      "id": "qres",
+      "date": "2026.02.11",
+      "cat": "facility",
+      "name": "최**",
+      "title": [
+        "소속 선수 숙소 이용 관련 문의",
+        "Athlete residence inquiry"
+      ],
+      "body": [
+        "지방 거주 선수 지망생입니다. 입단할 경우 숙소 이용이 가능한지 궁금합니다.",
+        "I live outside Seoul and hope to join the team. Is athlete accommodation available?"
+      ],
+      "answer": [
+        "선수 전용 숙소는 소속 선수단을 대상으로 운영합니다. 배정 관련 사항은 선수단의 내부 운영 기준에 따릅니다.",
+        "Athlete accommodation is operated for team members. Placement follows internal team arrangements."
+      ]
+    },
+    {
+      "id": "qmedical",
+      "date": "2026.02.05",
+      "cat": "facility",
+      "name": "윤**",
+      "title": [
+        "일반 회원도 물리치료를 받을 수 있나요?",
+        "Is physical therapy available to general members?"
+      ],
+      "body": [
+        "체육관에서 물리치료를 받을 수 있는지 문의드립니다.",
+        "Can general gym members book physical therapy?"
+      ],
+      "answer": [
+        "의료지원은 소속 선수단을 대상으로 운영하며 외부인 대상 치료 예약은 받지 않습니다.",
+        "Medical support is provided to team athletes; external therapy bookings are not available."
+      ]
+    }
+  ],
+  "internal": [
+    {
+      "id": "i1",
+      "cat": "MEDICAL",
+      "date": [
+        "2026.03.04",
+        "2026.03.04"
+      ],
+      "author": [
+        "박남욱",
+        "Park Namwook"
+      ],
+      "title": [
+        "전담 물리치료사 이용 및 일정 조율 안내",
+        "Dedicated therapist scheduling"
+      ],
+      "body": [
+        "다들 김단 선생님께 치료 요청할 일이 있으면 재경이 훈련 및 치료 일정에 지장 없도록 선생님과 미리 협의해 주세요. 갑자기 찾아가거나 일정을 바꾸지 않도록 부탁합니다.",
+        "If you need treatment from Mr. Kim, please coordinate with him in advance so it doesn’t interfere with Jaekyung’s training or therapy. Please don’t show up unannounced or change appointments without asking."
+      ],
+      "comments": [
+        {
+          "author": [
+            "주재경",
+            "Joo Jaekyung"
+          ],
+          "time": "2026.03.04 14:32",
+          "body": [
+            "뭔 협의? 김단은 내 거야",
+            "What coordination? Kim Dan is mine."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "i2",
+      "cat": "OPERATIONS",
+      "date": [
+        "2026.02.22",
+        "2026.02.22"
+      ],
+      "author": [
+        "박남욱",
+        "Park Namwook"
+      ],
+      "title": [
+        "유소년 격투기 프로그램 개설 재검토 요청",
+        "Reconsidering a youth martial arts program"
+      ],
+      "body": [
+        "예전부터 말씀드린 초등부 수업 건입니다. 기초 체력 및 레슬링 위주로 주 2회 소규모 수업부터 시작해 보면 어떨까요. 다시 한번 검토 요청합니다.",
+        "About the elementary school classes I’ve brought up before. How about starting with a small group twice a week, focusing on basic fitness and wrestling? Please reconsider."
+      ],
+      "comments": [
+        {
+          "author": [
+            "주재경",
+            "Joo Jaekyung"
+          ],
+          "time": "2026.02.22 11:48",
+          "body": [
+            "안 됩니다",
+            "No."
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2026.02.22 12:03",
+          "body": [
+            "재경아 이유라도 좀 알려주라.",
+            "Jaekyung, at least tell me why."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "i3",
+      "cat": "MEDICAL",
+      "date": [
+        "2026.01.28",
+        "2026.01.28"
+      ],
+      "author": [
+        "박남욱",
+        "Park Namwook"
+      ],
+      "title": [
+        "정기 치료 일정 재개",
+        "Regular treatment schedule resumed"
+      ],
+      "body": [
+        "오늘부터 김단 선생님 업무 복귀했습니다. 기존 치료 일정대로 진행합니다. 다들 무리하게 부탁하지 말고 필요한 경우 미리 연락 주세요.",
+        "Mr. Kim is back at work today. Regular therapy appointments have resumed. Please don’t overload him and coordinate requests in advance."
+      ],
+      "comments": [
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2026.01.28 10:21",
+          "body": [
+            "단 선생님 돌아오셨어요?!!",
+            "Mr. Kim is back?!!"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "i4",
+      "cat": "FACILITY",
+      "date": [
+        "2026.01.12",
+        "2026.01.12"
+      ],
+      "author": [
+        "정요셉",
+        "Jung Joseph"
+      ],
+      "title": [
+        "선수 숙소 공용 공간 이용 안내",
+        "Shared spaces in athlete accommodation"
+      ],
+      "body": [
+        "공용 냉장고에 개인 음식 보관할 때 이름 붙여 두세요. 먹고 남은 음식 정리하고 공용 식기 사용 후 제자리에 두기 바랍니다.",
+        "Label personal food in the shared fridge. Clear leftovers and put shared dishes back after use."
+      ],
+      "comments": [
+        {
+          "author": [
+            "오대현",
+            "Oh Daehyun"
+          ],
+          "time": "2026.01.12 19:24",
+          "body": [
+            "확인했습니다.",
+            "Got it."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "i5",
+      "cat": "MEDICAL",
+      "date": [
+        "2025.12.27",
+        "2025.12.27"
+      ],
+      "author": [
+        "박남욱",
+        "Park Namwook"
+      ],
+      "title": [
+        "담당자 휴무 기간 중 의료지원 일정 변경",
+        "Temporary adjustment to medical support"
+      ],
+      "body": [
+        "김단 선생님 휴무로 당분간 정기 치료 일정 조정합니다. 기존 일정은 복귀 이후 재개할 예정이고, 별도 대체 인력은 채용하지 않습니다.",
+        "Regular appointments will be adjusted during Mr. Kim’s leave. Existing schedules will resume when he returns. No temporary replacement will be recruited."
+      ],
+      "comments": [],
+      "origin": "fan-created"
+    },
+    {
+      "id": "i6",
+      "cat": "FACILITY",
+      "date": [
+        "2025.11.19",
+        "2025.11.19"
+      ],
+      "author": [
+        "정요셉",
+        "Jung Joseph"
+      ],
+      "title": [
+        "운동 후 매트 정리 부탁합니다",
+        "Please wipe down the mats after training"
+      ],
+      "body": [
+        "스파링 끝나고 땀 흘린 자리 그대로 두고 가지 마세요. 매트는 본인이 사용한 구역까지 닦아 놓고 장갑이나 보호대도 챙겨 가세요. 다음 타임 회원들이 사용합니다.",
+        "Do not leave sweaty mats after sparring. Wipe down the area you used and take your gloves and protective gear with you. Other members train there next."
+      ],
+      "comments": [
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.11.19 20:52",
+          "body": [
+            "넵 확인했슴다!!",
+            "Yes, understood!!"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "i7",
+      "cat": "FACILITY",
+      "date": [
+        "2025.08.20",
+        "2025.08.20"
+      ],
+      "author": [
+        "박남욱",
+        "Park Namwook"
+      ],
+      "title": [
+        "선수 숙소 내 소음 관련 안내",
+        "Noise in the athlete residence"
+      ],
+      "body": [
+        "숙소에 있는 사람들, 밤낮 가리지 말고 방에서 소리 좀 지르지 맙시다. 옆방은 물론 복도까지 다 들립니다. 쉬는 선수들도 있으니까 서로 배려합시다.",
+        "Everyone in the residence: please stop shouting in your rooms, day or night. People in the next room and even out in the hallway can hear you. Other athletes are trying to rest, so be considerate."
+      ],
+      "comments": [
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.08.20 21:15",
+          "body": [
+            "죄송함다...",
+            "Sorry…"
+          ]
+        },
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2025.08.20 21:42",
+          "body": [
+            "누구라고는 안 했는데.",
+            "Nobody mentioned any names."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "i8",
+      "cat": "FACILITY",
+      "date": [
+        "2025.07.19",
+        "2025.07.19"
+      ],
+      "author": [
+        "박남욱",
+        "Park Namwook"
+      ],
+      "title": [
+        "훈련장 및 락커룸 청소",
+        "Training floor and locker room clean-up"
+      ],
+      "body": [
+        "금요일 훈련 끝난 뒤 공용 장비랑 락커룸 정리 부탁합니다. 쓰고 난 수건은 수거함에, 개인 장비는 각자 보관함에 넣어 주세요.",
+        "After Friday training, please tidy the shared equipment and locker room. Put used towels in the bin and personal gear in your own locker."
+      ],
+      "comments": [],
+      "origin": "fan-created"
+    }
+  ],
+  "values": [
+    [
+      "DISCIPLINE",
+      "규율",
+      "Discipline"
+    ],
+    [
+      "RESPECT",
+      "존중",
+      "Respect"
+    ],
+    [
+      "FOCUS",
+      "집중",
+      "Focus"
+    ],
+    [
+      "ENDURE",
+      "인내",
+      "Endurance"
+    ],
+    [
+      "DOMINATE",
+      "지배",
+      "Dominance"
+    ]
+  ],
+  "facilities": [
+    [
+      "MMA",
+      "종합격투기",
+      "Mixed martial arts",
+      "타격과 그래플링을 함께 훈련하는 종합격투기 프로그램.",
+      "Integrated striking and grappling training."
+    ],
+    [
+      "SPARRING",
+      "스파링",
+      "Sparring",
+      "선수단의 실전 감각과 경기 운영 훈련.",
+      "Live practice for competitive preparation."
+    ],
+    [
+      "JIU-JITSU",
+      "주짓수",
+      "Brazilian jiu-jitsu",
+      "그라운드 기술 및 그래플링 훈련.",
+      "Ground technique and grappling practice."
+    ],
+    [
+      "STRENGTH",
+      "체력 훈련",
+      "Strength & conditioning",
+      "선수의 체력과 근력을 위한 훈련.",
+      "Athletic strength and conditioning."
+    ],
+    [
+      "MEDICAL",
+      "물리치료",
+      "Physical therapy",
+      "소속 선수의 회복과 재활을 위한 의료지원.",
+      "Recovery and rehabilitation support for team athletes."
+    ],
+    [
+      "RESIDENCE",
+      "선수 숙소",
+      "Athlete residence",
+      "소속 선수 전용 숙소 별도 운영.",
+      "Separate accommodation for team athletes."
+    ]
+  ],
+  "schedule": [
+    {
+      "days": [
+        "월 · 수 · 금",
+        "Monday · Wednesday · Friday"
+      ],
+      "rows": [
+        [
+          "08:00 – 09:30",
+          [
+            "외부 근력 운동 · 크로스핏 / 헬스",
+            "External strength training · CrossFit / gym"
+          ]
+        ],
+        [
+          "10:00",
+          [
+            "체육관 출근 · 컨디션 체크",
+            "Arrive at training center · condition check"
+          ]
+        ],
+        [
+          "10:30 – 12:00",
+          [
+            "개인 기술 훈련 · 미트 / 그래플링",
+            "Individual technical training · pads / grappling"
+          ]
+        ],
+        [
+          "13:30 – 16:00",
+          [
+            "선수단 합동 훈련",
+            "Team training"
+          ]
+        ],
+        [
+          "16:30 – 17:30",
+          [
+            "주재경 정기 물리치료 · 김단",
+            "Joo Jaekyung’s regular therapy · Kim Dan"
+          ]
+        ],
+        [
+          "19:00 – 21:00",
+          [
+            "저녁 훈련 · 스파링",
+            "Evening training · sparring"
+          ]
+        ]
+      ]
+    },
+    {
+      "days": [
+        "화 · 목",
+        "Tuesday · Thursday"
+      ],
+      "rows": [
+        [
+          "08:00 – 09:30",
+          [
+            "외부 근력 운동 · 헬스",
+            "External strength training · gym"
+          ]
+        ],
+        [
+          "10:00",
+          [
+            "체육관 출근",
+            "Arrive at training center"
+          ]
+        ],
+        [
+          "11:00 – 12:30",
+          [
+            "개인 기술 훈련",
+            "Individual technical training"
+          ]
+        ],
+        [
+          "14:30 – 16:30",
+          [
+            "주짓수 · 레슬링",
+            "Jiu-jitsu · wrestling"
+          ]
+        ],
+        [
+          "17:00",
+          [
+            "회복 및 컨디션 관리 · 김단",
+            "Recovery and conditioning · Kim Dan"
+          ]
+        ],
+        [
+          "19:00 – 20:30",
+          [
+            "저녁 훈련",
+            "Evening training"
+          ]
+        ]
+      ]
+    },
+    {
+      "days": [
+        "토요일",
+        "Saturday"
+      ],
+      "rows": [
+        [
+          "10:30 – 12:00",
+          [
+            "체력 및 기술 훈련",
+            "Conditioning and technical practice"
+          ]
+        ],
+        [
+          "14:00 – 16:00",
+          [
+            "선수단 합동 훈련",
+            "Team training"
+          ]
+        ],
+        [
+          "17:00",
+          [
+            "개인 회복 및 일정 조율",
+            "Individual recovery and scheduling"
+          ]
+        ]
+      ]
+    }
+  ],
+  "teamSchedule": [
+    {
+      "days": [
+        "월 · 수 · 금",
+        "Monday · Wednesday · Friday"
+      ],
+      "rows": [
+        [
+          "10:00 – 11:30",
+          [
+            "개인 체력 훈련 · 워밍업",
+            "Individual conditioning · warm-up"
+          ]
+        ],
+        [
+          "13:30 – 16:00",
+          [
+            "선수단 합동 MMA · 정요셉 코치",
+            "Team MMA practice · Coach Jung Joseph"
+          ]
+        ],
+        [
+          "16:00 – 17:30",
+          [
+            "개인 보강 훈련 · 회복",
+            "Individual supplemental training · recovery"
+          ]
+        ],
+        [
+          "19:00 – 21:00",
+          [
+            "스파링 · 지도진",
+            "Sparring · coaching staff"
+          ]
+        ]
+      ]
+    },
+    {
+      "days": [
+        "화 · 목",
+        "Tuesday · Thursday"
+      ],
+      "rows": [
+        [
+          "10:30 – 12:00",
+          [
+            "타격 기본기 · 미트",
+            "Striking fundamentals · pads"
+          ]
+        ],
+        [
+          "14:30 – 16:30",
+          [
+            "레슬링 · 그래플링 · 박남욱 코치",
+            "Wrestling · grappling · Coach Park Namwook"
+          ]
+        ],
+        [
+          "16:30 – 17:30",
+          [
+            "개별 훈련 · 회복",
+            "Individual drills · recovery"
+          ]
+        ],
+        [
+          "19:00 – 20:30",
+          [
+            "선수단 저녁 훈련",
+            "Evening team session"
+          ]
+        ]
+      ]
+    },
+    {
+      "days": [
+        "토요일",
+        "Saturday"
+      ],
+      "rows": [
+        [
+          "10:30 – 12:00",
+          [
+            "체력 및 기술 훈련",
+            "Conditioning and technical practice"
+          ]
+        ],
+        [
+          "14:00 – 16:00",
+          [
+            "선수단 합동 훈련 · 지도진",
+            "Joint team practice · coaching staff"
+          ]
+        ],
+        [
+          "16:30",
+          [
+            "주간 훈련 점검 및 시설 정리",
+            "Weekly training review and gym cleanup"
+          ]
+        ]
+      ]
+    }
+  ],
+  "freeBoard": [
+    {
+      "id": "watch",
+      "cat": "LOST",
+      "date": [
+        "2026.03.02",
+        "2026.03.02"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "피티실에 시계 두고 가신 분 계세요?",
+        "Did someone leave a watch in the PT room?"
+      ],
+      "body": [
+        "어제 피티실 테이블 위에 시계 두고 가신 분!! 오늘 청소하다 발견했는데 엄청 비싸 보이길래 일단 손 안 댔슴다. 주인분 찾아가십쇼!!",
+        "Did someone leave a watch on the PT room table yesterday?!! I found it while cleaning today. It looks really expensive, so I didn’t touch it. Whoever owns it, please come get it!!"
+      ],
+      "comments": [
+        {
+          "author": [
+            "김창민",
+            "Kim Changmin"
+          ],
+          "time": "2026.03.02 10:18",
+          "body": [
+            "재경이 형 거 아냐?",
+            "Isn’t that Jaekyung’s?"
+          ]
+        },
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2026.03.02 10:20",
+          "body": [
+            "나도 그런 줄 알았는데 재경이 오늘 시계 차고 왔던데.",
+            "I thought so too, but Jaekyung was wearing a watch when he came in today."
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2026.03.02 10:24",
+          "body": [
+            "윤구야 그냥 그대로 둬라. 잃어버리면 큰일 난다.",
+            "Yungu, just leave it where it is. We’ll be in trouble if it goes missing."
+          ]
+        },
+        {
+          "author": [
+            "김단",
+            "Kim Dan"
+          ],
+          "time": "2026.03.02 10:37",
+          "body": [
+            "헉 ㅠㅠ 죄송해요 제가 어제 깜빡하고 두고 갔나봐요. 이따 가서 챙길게요!",
+            "Oh no T_T I’m so sorry, I must have forgotten it there yesterday. I’ll pick it up later!"
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2026.03.02 10:39",
+          "body": [
+            "근데 단 쌤이 왜 피티실에...?",
+            "But why were you in the PT room, Mr. Kim…?"
+          ],
+          "replyTo": [
+            "김단",
+            "Kim Dan"
+          ]
+        },
+        {
+          "author": [
+            "주재경",
+            "Joo Jaekyung"
+          ],
+          "time": "2026.03.02 10:43",
+          "body": [
+            "내가 챙겼으니까 됐어.",
+            "I’ve got it. That’s enough."
+          ],
+          "replyTo": [
+            "김단",
+            "Kim Dan"
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2026.03.02 10:45",
+          "body": [
+            "넵...!!",
+            "Yes, sir…!!"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "fridge",
+      "cat": "FACILITY",
+      "date": [
+        "2026.02.26",
+        "2026.02.26"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "냉장고에서 반찬 가져가신 분",
+        "Who took the side dishes from the fridge?"
+      ],
+      "body": [
+        "선수단 냉장고 오른쪽에 제 이름 써 놓은 반찬통 있었는데 혹시 보신 분 계심까? 저녁에 먹으려고 아껴둔 검다 ㅠㅠ",
+        "There was a container of side dishes with my name on it on the right side of the team fridge. Has anyone seen it? I was saving it for dinner T_T"
+      ],
+      "comments": [
+        {
+          "author": [
+            "오대현",
+            "Oh Daehyun"
+          ],
+          "time": "2026.02.26 17:12",
+          "body": [
+            "맨 밑에 있어. 아까 자리 없어서 옮겼다.",
+            "It’s on the bottom shelf. I moved it earlier because there was no room."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2026.02.26 17:13",
+          "body": [
+            "있슴다!!!!!! 감사함다 형!!!!!!",
+            "FOUND IT!!!!!! Thanks, hyung!!!!!!"
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2026.02.26 17:29",
+          "body": [
+            "다들 유통기한 지난 음식은 각자 정리해라. 윤구 혼자 치우지 않게.",
+            "Everyone, clear out your own expired food. Don’t leave all the cleaning to Yungu."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "dinner-feb",
+      "cat": "DINNER",
+      "date": [
+        "2026.02.13",
+        "2026.02.13"
+      ],
+      "author": [
+        "정요셉",
+        "Jung Joseph"
+      ],
+      "title": [
+        "다음 주 회식 인원 확인",
+        "Headcount for next week’s team dinner"
+      ],
+      "body": [
+        "다음 주 금요일 저녁 훈련 끝나고 고기 먹으러 갑니다. 참석 못 하는 사람 있으면 댓글 남겨주세요.",
+        "We’re going out for barbecue after evening training next Friday. Leave a comment if you can’t make it."
+      ],
+      "comments": [
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2026.02.13 12:03",
+          "body": [
+            "저 무조건 감다!! 삼겹살임까?!",
+            "I’m definitely in!! Is it pork belly?!"
+          ]
+        },
+        {
+          "author": [
+            "곽준범",
+            "Kwak Junbeom"
+          ],
+          "time": "2026.02.13 12:09",
+          "body": [
+            "윤구야 훈련부터 해라.",
+            "Yungu, finish training first."
+          ]
+        },
+        {
+          "author": [
+            "김단",
+            "Kim Dan"
+          ],
+          "time": "2026.02.13 12:31",
+          "body": [
+            "저도 참석할 수 있을 것 같아요!",
+            "I think I can make it too!"
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2026.02.13 12:38",
+          "body": [
+            "재경이한테도 물어보고 자리 예약할게.",
+            "I’ll check with Jaekyung and book a table."
+          ]
+        },
+        {
+          "author": [
+            "주재경",
+            "Joo Jaekyung"
+          ],
+          "time": "2026.02.13 12:46",
+          "body": [
+            "나도 가.",
+            "I’m coming too."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "towel",
+      "cat": "FACILITY",
+      "date": [
+        "2026.02.05",
+        "2026.02.05"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "제발 수건은 수거함에 넣어주세요 ㅠㅠ",
+        "Please put towels in the laundry bin T_T"
+      ],
+      "body": [
+        "오늘 마감하고 수건만 일곱 장 주웠슴다. 코너 기둥 위에 걸어 놓으신 분도 있었슴다. 운동 끝나면 수거함에 꼭 넣어주십쇼!!",
+        "I picked up seven towels after closing today. Someone even left one hanging on a corner post. Please put them in the laundry bin after training!!"
+      ],
+      "comments": [
+        {
+          "author": [
+            "김창민",
+            "Kim Changmin"
+          ],
+          "time": "2026.02.05 22:44",
+          "body": [
+            "미안하다. 내일 내가 정리할게.",
+            "Sorry. I’ll tidy up tomorrow."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2026.02.05 22:46",
+          "body": [
+            "진짜죠?? 캡처했슴다!!",
+            "For real?? I took a screenshot."
+          ]
+        },
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2026.02.05 22:50",
+          "body": [
+            "윤구 고생했다. 내일 다 같이 정리하자.",
+            "Good work, Yungu. We’ll all clean up tomorrow."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "glove",
+      "cat": "LOST",
+      "date": [
+        "2026.01.30",
+        "2026.01.30"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "제 글러브 한 짝만 찾아주세요",
+        "Please help me find my other glove"
+      ],
+      "body": [
+        "검은색 왼손 글러브임다. 오른손은 있는데 왼손만 없슴다. 어제 스파링 끝나고 어디다 뒀는지 모르겠슴다 ㅠㅠ",
+        "It’s a black left-hand glove. I have the right one, but the left is missing. I can’t remember where I put it after sparring yesterday."
+      ],
+      "comments": [
+        {
+          "author": [
+            "곽준범",
+            "Kwak Junbeom"
+          ],
+          "time": "2026.01.30 11:22",
+          "body": [
+            "샌드백 옆 의자에 있던데.",
+            "I saw it on the bench next to the heavy bags."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2026.01.30 11:28",
+          "body": [
+            "찾았슴다!!!! 감사함다!!!!",
+            "Found it!!!! Thank you!!!!"
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2026.01.30 11:35",
+          "body": [
+            "장비 좀 챙겨라 윤구야.",
+            "Keep track of your gear, Yungu."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "dan-birthday",
+      "cat": "BIRTHDAY",
+      "date": [
+        "2025.12.26",
+        "2025.12.26"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "단 선생님 생일 축하드림다!",
+        "Happy birthday, Mr. Kim!"
+      ],
+      "body": [
+        "단 선생님 오늘 생일이시죠? 나중에 이 글 보시면 꼭 아셨으면 좋겠슴다. 선생님 생일 진짜 많이 축하드림다!! 저희 다음에 다 같이 케이크 먹어요.",
+        "Mr. Kim, it’s your birthday today, right? I hope you see this later. Happy, happy birthday! Let’s all have cake together next time."
+      ],
+      "comments": [
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2025.12.26 10:15",
+          "body": [
+            "단 선생님 생일 축하합니다. 나중에 체육관에서 봅시다.",
+            "Happy birthday, Mr. Kim. See you back at the gym."
+          ]
+        },
+        {
+          "author": [
+            "오대현",
+            "Oh Daehyun"
+          ],
+          "time": "2025.12.26 10:28",
+          "body": [
+            "생일 축하드려요 선생님.",
+            "Happy birthday, Mr. Kim."
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2025.12.26 11:04",
+          "body": [
+            "선생님 생일 축하드립니다. 다음에 밥 한번 같이 먹어요.",
+            "Happy birthday, Mr. Kim. Let’s get a meal together sometime."
+          ]
+        },
+        {
+          "author": [
+            "김창민",
+            "Kim Changmin"
+          ],
+          "time": "2025.12.26 13:10",
+          "body": [
+            "선생님 생일 축하드립니다!",
+            "Happy birthday, Mr. Kim!"
+          ]
+        },
+        {
+          "author": [
+            "김단",
+            "Kim Dan"
+          ],
+          "time": "2026.01.28 18:23",
+          "body": [
+            "제가 이 글을 이제 봤네요 ㅠㅠ 다들 정말 감사합니다. 늦었지만 너무 기뻐요.",
+            "I only just saw this T_T Thank you so much, everyone. I know it’s late, but it means a lot."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2026.01.28 18:25",
+          "body": [
+            "단 쌤!!!!!!!!!!!!! 저 케이크 사오겠슴다!!!!!!!!",
+            "MR. KIM!!!!!!!!!!!!! I’ll get the cake!!!!!!!!"
+          ],
+          "replyTo": [
+            "김단",
+            "Kim Dan"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "namwook-birthday",
+      "cat": "BIRTHDAY",
+      "date": [
+        "2025.11.07",
+        "2025.11.07"
+      ],
+      "author": [
+        "정요셉",
+        "Jung Joseph"
+      ],
+      "title": [
+        "남욱이 형 생일 축하합니다",
+        "Happy birthday, Namwook"
+      ],
+      "body": [
+        "오늘 박남욱 코치님 생일입니다. 훈련 끝나고 케이크 준비했으니까 다들 잠깐 남아 주세요.",
+        "It’s Coach Park’s birthday today. We’ve got cake for after training, so everyone please stick around for a bit."
+      ],
+      "comments": [
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.11.07 10:33",
+          "body": [
+            "코치님 생일 축하드림다!!!",
+            "Happy birthday, coach!!!"
+          ]
+        },
+        {
+          "author": [
+            "김단",
+            "Kim Dan"
+          ],
+          "time": "2025.11.07 12:18",
+          "body": [
+            "코치님 생일 진심으로 축하드립니다!",
+            "Wishing you a very happy birthday, coach!"
+          ]
+        },
+        {
+          "author": [
+            "주재경",
+            "Joo Jaekyung"
+          ],
+          "time": "2025.11.07 15:01",
+          "body": [
+            "형 생일 축하해.",
+            "Happy birthday, hyung."
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2025.11.07 15:24",
+          "body": [
+            "고맙다 다들. 케이크는 훈련 끝나고 같이 먹자.",
+            "Thanks, everyone. Let’s share the cake after training."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "dinner-oct",
+      "cat": "DINNER",
+      "date": [
+        "2025.10.17",
+        "2025.10.17"
+      ],
+      "author": [
+        "박남욱",
+        "Park Namwook"
+      ],
+      "title": [
+        "복귀전 끝났으니 회식 한번 합시다",
+        "Let’s have a dinner after the comeback fight"
+      ],
+      "body": [
+        "지난 경기 준비하느라 다들 고생 많았습니다. 다음 주 중에 저녁 한 끼 같이 먹을까 하는데 목요일이나 금요일 중 괜찮은 날 얘기해 주세요.",
+        "Everyone worked hard preparing for the last fight. Let’s have dinner together next week. Let me know whether Thursday or Friday works for you."
+      ],
+      "comments": [
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.10.17 14:05",
+          "body": [
+            "둘 다 됨다!!!!!!!!",
+            "Either works for me!!!!!!!!"
+          ]
+        },
+        {
+          "author": [
+            "오대현",
+            "Oh Daehyun"
+          ],
+          "time": "2025.10.17 14:18",
+          "body": [
+            "금요일이 좋습니다.",
+            "Friday works for me."
+          ]
+        },
+        {
+          "author": [
+            "김단",
+            "Kim Dan"
+          ],
+          "time": "2025.10.17 14:23",
+          "body": [
+            "저는 금요일 괜찮아요.",
+            "Friday works for me."
+          ]
+        },
+        {
+          "author": [
+            "주재경",
+            "Joo Jaekyung"
+          ],
+          "time": "2025.10.17 14:28",
+          "body": [
+            "금요일.",
+            "Friday."
+          ]
+        },
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2025.10.17 14:31",
+          "body": [
+            "그럼 금요일로 하자.",
+            "Friday it is."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "shoes",
+      "cat": "FACILITY",
+      "date": [
+        "2025.09.20",
+        "2025.09.20"
+      ],
+      "author": [
+        "곽준범",
+        "Kwak Junbeom"
+      ],
+      "title": [
+        "레슬링화 서로 바뀐 것 같습니다",
+        "I think someone swapped wrestling shoes"
+      ],
+      "body": [
+        "신발장에 같은 모델이 두 켤레 있던데 제 건 안쪽에 이니셜 적혀 있습니다. 확인 부탁드립니다.",
+        "There are two pairs of the same wrestling shoe in the rack. Mine have my initials written on the inside. Please check yours."
+      ],
+      "comments": [
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.09.20 15:12",
+          "body": [
+            "혹시 사이즈 몇임까?",
+            "What size are they?"
+          ]
+        },
+        {
+          "author": [
+            "곽준범",
+            "Kwak Junbeom"
+          ],
+          "time": "2025.09.20 15:18",
+          "body": [
+            "윤구야 네 건 아닐 거다.",
+            "Yungu, I’m pretty sure they aren’t yours."
+          ]
+        },
+        {
+          "author": [
+            "오대현",
+            "Oh Daehyun"
+          ],
+          "time": "2025.09.20 15:45",
+          "body": [
+            "내가 잘못 넣었네. 바꿔놨어.",
+            "I put mine in the wrong spot. Swapped them back."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "head-coach-return",
+      "cat": "CASUAL",
+      "date": [
+        "2025.08.28",
+        "2025.08.28"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "재경이 형 언제 돌아오심까??",
+        "When is Jaekyung hyung coming back??"
+      ],
+      "body": [
+        "재경이 형 요즘 체육관에 통 안 나오시는데 언제 돌아오시는지 아는 분 계심까?? 저 휴가 갔다 온 뒤로 형 얼굴 한 번도 못 뵀슴다. 코치님 혹시 들으신 거 없슴까?!",
+        "Jaekyung hyung hasn’t been at the gym lately. Does anyone know when he’ll be back?? I haven’t seen him once since I got back from leave. Coach, have you heard anything?!"
+      ],
+      "comments": [
+        {
+          "author": [
+            "김창민",
+            "Kim Changmin"
+          ],
+          "time": "2025.08.28 13:17",
+          "body": [
+            "너 올라온 뒤로도 못 봤냐 ㅋㅋ",
+            "You still haven’t seen him since you got back? lol"
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.08.28 13:19",
+          "body": [
+            "넵... 저만 못 뵌 줄 알았슴다.",
+            "Yeah… I thought I was the only one who hadn’t seen him."
+          ],
+          "replyTo": [
+            "김창민",
+            "Kim Changmin"
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2025.08.28 13:34",
+          "body": [
+            "재경이는 아직 개인 일정 중이다. 돌아오면 알려줄 테니까 다들 평소대로 훈련해.",
+            "Jaekyung has personal commitments at the moment. I’ll let you know when he’s back, so keep training as usual."
+          ]
+        },
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2025.08.28 13:37",
+          "body": [
+            "윤구야 그동안 내가 있으니까 걱정 말고 오늘 저녁 훈련이나 들어와라.",
+            "Yungu, I’m here in the meantime. Don’t worry about it and get to evening training."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.08.28 13:38",
+          "body": [
+            "넵 코치님!! 알겠슴다!!",
+            "Yes, coach!! Got it!!"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "yungu-birthday",
+      "cat": "BIRTHDAY",
+      "date": [
+        "2025.08.19",
+        "2025.08.19"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "오늘 저 생일임다!!!",
+        "It’s my birthday today!!!"
+      ],
+      "body": [
+        "혹시 오늘 하루는 마감 청소 면제 같은 거 없슴까?? ㅎㅎ",
+        "Is there any chance I get a pass on closing cleanup for today?? Haha"
+      ],
+      "comments": [
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2025.08.19 10:07",
+          "body": [
+            "생일 축하한다 ㅋㅋ 청소 끝나고 케이크 먹자.",
+            "Happy birthday lol. Cake after cleaning."
+          ]
+        },
+        {
+          "author": [
+            "김창민",
+            "Kim Changmin"
+          ],
+          "time": "2025.08.19 10:12",
+          "body": [
+            "생일 축하해 윤구야. 내가 오늘 매트 닦을게.",
+            "Happy birthday, Yungu. I’ll wipe the mats today."
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2025.08.19 10:18",
+          "body": [
+            "올해도 부상 없이 열심히 하자. 생일 축하한다.",
+            "Keep working hard and stay injury-free this year. Happy birthday."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.08.19 10:20",
+          "body": [
+            "창민이 형 사랑함다!!!!!!",
+            "Changmin hyung, I love you!!!!!!"
+          ],
+          "replyTo": [
+            "김창민",
+            "Kim Changmin"
+          ]
+        },
+        {
+          "author": [
+            "오대현",
+            "Oh Daehyun"
+          ],
+          "time": "2025.08.19 10:41",
+          "body": [
+            "윤구야 생일 축하해 ㅋㅋ 간식 먹으러 와.",
+            "Happy birthday, Yungu lol. Come get some snacks."
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "filming-leave",
+      "cat": "CASUAL",
+      "date": [
+        "2025.07.28",
+        "2025.07.28"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "저 이번 주 목요일부터 휴가임돠!!",
+        "I’m on leave from this Thursday!!"
+      ],
+      "body": [
+        "희성이 형 촬영 때문에 저도 같이 내려가게 됐슴다!! 목요일부터 며칠 휴가임다! 마감 청소는 잘 부탁드림다!!!",
+        "I’m heading out of town with Heeseong hyung for his shoot!! I’ll be away from the gym for a few days starting this Thursday. Please take care of closing cleanup for me!!!"
+      ],
+      "comments": [
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2025.07.28 11:13",
+          "body": [
+            "그래 잘 다녀와. 올라오는 일정 바뀌면 연락하고.",
+            "Have a good trip. Let me know if your return plans change."
+          ]
+        },
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2025.07.28 11:19",
+          "body": [
+            "가서 사진 많이 찍고 단톡방에 보내라 ㅋㅋ",
+            "Take lots of pictures and send them to the group chat lol."
+          ]
+        },
+        {
+          "author": [
+            "오대현",
+            "Oh Daehyun"
+          ],
+          "time": "2025.07.28 11:22",
+          "body": [
+            "윤구야 가서 신나게 놀지만 말고 희성이 형 잘 도와줘라.",
+            "Yungu, make sure you help Heeseong hyung, not just have fun."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.07.28 11:25",
+          "body": [
+            "넵!! 사진 많이 찍어서 보내겠슴다!!!!",
+            "Yes!! I’ll take lots of pictures and send them!!!!"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "jaekyung-birthday",
+      "cat": "BIRTHDAY",
+      "date": [
+        "2025.06.21",
+        "2025.06.21"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "관장님 생일 축하드림다!!!!",
+        "Happy birthday, boss!!!!"
+      ],
+      "body": [
+        "재경이 형 생일 축하드림다!!!!! 오늘도 훈련하러 오심까?",
+        "Happy birthday, Jaekyung hyung!!!!! Are you coming in to train today too?"
+      ],
+      "comments": [
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2025.06.21 09:08",
+          "body": [
+            "생일 축하한다 재경아.",
+            "Happy birthday, Jaekyung."
+          ]
+        },
+        {
+          "author": [
+            "박남욱",
+            "Park Namwook"
+          ],
+          "time": "2025.06.21 09:20",
+          "body": [
+            "생일 축하한다. 오늘은 좀 쉬어도 된다.",
+            "Happy birthday. You can take it easy today."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.06.21 10:04",
+          "body": [
+            "형 벌써 체육관 오셨슴까?!?!",
+            "Hyung, are you at the gym already?!?!"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "water-bottles",
+      "cat": "FACILITY",
+      "date": [
+        "2025.05.31",
+        "2025.05.31"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "매트 위에 물통 두고 가지 말아 주세요!!",
+        "Please don’t leave water bottles on the mats!!"
+      ],
+      "body": [
+        "제가 바닥 닦다가 물통을 자꾸 걷어차고 있슴다 ㅠㅠ 운동 끝나고 각자 물통 좀 챙겨주십쇼!! 이름 안 적힌 건 신발장 옆 바구니에 넣어 뒀슴다.",
+        "I keep kicking water bottles while mopping T_T Please take your own bottle after training. I put the unmarked ones in the basket next to the shoe rack."
+      ],
+      "comments": [
+        {
+          "author": [
+            "정요셉",
+            "Jung Joseph"
+          ],
+          "time": "2025.05.31 21:26",
+          "body": [
+            "윤구야 고생했다. 다들 마감 전에 자기 자리 정리해.",
+            "Good work, Yungu. Everyone clean up your own area before closing."
+          ]
+        },
+        {
+          "author": [
+            "김단",
+            "Kim Dan"
+          ],
+          "time": "2025.05.31 21:42",
+          "body": [
+            "저도 다음부터 확인할게요. 청소하시느라 고생하셨어요!",
+            "I’ll make sure to check next time too. Thanks for cleaning!"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    },
+    {
+      "id": "charger",
+      "cat": "LOST",
+      "date": [
+        "2025.04.24",
+        "2025.04.24"
+      ],
+      "author": [
+        "황윤구",
+        "Hwang Yungu"
+      ],
+      "title": [
+        "충전기 못 보셨나요 ㅠㅠ",
+        "Has anyone seen my charger? T_T"
+      ],
+      "body": [
+        "흰색 충전기임다. 어제 숙소에서 들고 나온 것 같은데 가방에 없슴다 ㅠㅠ 보신 분 있으면 연락 부탁드림다!!",
+        "It’s a white charger. I think I brought it from the dorm yesterday, but it isn’t in my bag. Please let me know if you’ve seen it."
+      ],
+      "comments": [
+        {
+          "author": [
+            "김창민",
+            "Kim Changmin"
+          ],
+          "time": "2025.04.24 12:03",
+          "body": [
+            "숙소 네 침대 머리맡에 꽂혀 있던데.",
+            "It’s plugged in by your bed in the dorm."
+          ]
+        },
+        {
+          "author": [
+            "황윤구",
+            "Hwang Yungu"
+          ],
+          "time": "2025.04.24 12:08",
+          "body": [
+            "아...",
+            "Oh…"
+          ]
+        },
+        {
+          "author": [
+            "김창민",
+            "Kim Changmin"
+          ],
+          "time": "2025.04.24 12:09",
+          "body": [
+            "이번 달만 몇 번째냐.",
+            "How many times is that just this month?"
+          ]
+        }
+      ],
+      "origin": "fan-created"
+    }
+  ]
+};
+
+</script>
+<script>
+(()=>{
+const app=document.querySelector('#app');
+let lang=localStorage.getItem('tb-lang')==='en'?1:0, portal=false, menu=false, filter='all', query='', boardPage=1, previousRoute='';
+const tr=(ko,en)=>lang?en:ko, l=v=>Array.isArray(v)?v[lang]:v;
+const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tx=v=>e(l(v)), path=()=>location.hash.slice(1).split('/').filter(Boolean), go=p=>location.hash=p;
+const sentences=v=>String(l(v)??'').trim().split(/(?<!\bMr\.)(?<!\bMrs\.)(?<!\bMs\.)(?<!\bDr\.)(?<!\bProf\.)(?<!\bSt\.)(?<=[.!?。！？])[^\S\n]+|\n+/i).filter(Boolean);
+const prose=v=>sentences(v).map(line=>e(line)).join('\n');
+const headings={about:['ABOUT','팀 소개','The team'],fighters:['FIGHTERS','소속 선수','Our athletes'],staff:['STAFF','지도진 및 스태프','Coaching & support'],records:['FIGHT RECORD','경기 기록','Selected fight history'],facility:['FACILITY','훈련 시설 및 이용 안내','Training & facilities'],news:['NEWS','선수단 소식','Team news'],notice:['NOTICE','공지 및 채용','Notices & recruitment'],qa:['Q&A','공개 문의 게시판','Public inquiries'],intranet:['INTRANET','관계자 전용 공간','Staff portal']};
+const navs=['about','fighters','staff','records','facility','news','notice','qa'];
+const categories={all:['전체','All'],match:['경기','Fights'],team:['선수단','Team'],media:['미디어','Media'],honors:['수상','Honors'],community:['사회공헌','Community'],general:['일반','General'],recruit:['채용','Recruitment'],classes:['수강','Classes'],facility:['시설','Facilities']};
+function head(page){return `<div class="topline"><div class="wrap"><div>${tr('비공식 팬 창작물 · 징크스를 모티브로 한 가상 사이트','UNOFFICIAL FAN PROJECT · JINX-INSPIRED FICTIONAL SITE')}</div><span class="extra">SEOUL, REPUBLIC OF KOREA</span></div></div><header class="site-header"><div class="wrap header-inner"><a class="wordmark" href="#home" aria-label="Team Black Home">TEAM BLACK<small>MMA TRAINING CENTER</small></a><nav class="nav ${menu?'open':''}" aria-label="${tr('주 메뉴','Main navigation')}">${navs.map(p=>`<a href="#${p}" class="${page===p?'active':''}" ${page===p?'aria-current="page"':''}>${headings[p][0]}</a>`).join('')}<a class="mobile-only" href="#intranet">INTRANET</a></nav><div class="header-actions"><div class="lang" aria-label="Language"><button data-lang="0" class="${lang===0?'selected':''}" aria-pressed="${lang===0}">KR</button><span style="color:#666">/</span><button data-lang="1" class="${lang===1?'selected':''}" aria-pressed="${lang===1}">EN</button></div><a href="#intranet" class="portal-link">INTRANET</a><button class="menu-toggle" aria-label="${tr('메뉴 열기','Open menu')}" aria-expanded="${menu}" data-menu>☰</button></div></div></header>`}
+function foot(){return `<footer class="footer"><div class="wrap"><div class="footer-top"><div><a class="footer-mark" href="#home">TEAM BLACK</a><p>NO PAIN. NO GAIN.</p><p class="prose">${prose(['서울 명동 로데오 · 대한민국','Myeongdong Rodeo, Seoul · Republic of Korea'])}</p></div><div><h3>${tr('일반 회원 운영','MEMBER HOURS')}</h3><p>MON – SAT / 10:00 – 23:00</p><p class="prose">${prose(['일요일 및 법정 공휴일 휴관','Closed Sundays & public holidays'])}</p></div><div><h3>${tr('바로가기','EXPLORE')}</h3><div class="footer-nav">${navs.map(p=>`<a href="#${p}">${headings[p][0]}</a>`).join('')}<a href="#intranet">INTRANET</a></div></div></div></div></footer>`}
+function pageTop(page,sub){let h=headings[page];return `<div class="page-top"><div class="wrap page-heading"><div><div class="eyebrow">TEAM BLACK / ${h[0]}</div><h1>${h[0]}</h1><p>${sub||tr(h[1],h[2])}</p></div></div></div>`}
+function sectionHead(title,sub,link,linkText){return `<div class="section-head"><div><h2>${title}</h2>${sub?`<p>${sub}</p>`:''}</div>${link?`<a class="text-link" href="#${link}">${linkText||tr('전체 보기','View all')}</a>`:''}</div>`}
+function cardPerson(p){return `<a class="athlete ${p.id==='jaekyung'?'featured':''}" href="#${p.group}/${p.id}"><div class="initials" aria-hidden="true">${p.initials}</div><div><div class="label">${p.nick||tx(p.role)}</div><h3>${tx(p.name)}</h3><div class="detail">${tx(p.detail)}</div></div><div class="bottom"><span>${tr('프로필 보기','View profile')}</span><span aria-hidden="true">+</span></div></a>`}
+function shortList(arr,page){return `<div>${arr.map(x=>`<a class="list-row" href="#${page}/${x.id}"><div class="meta">${tx(x.date)}</div><b>${tx(x.title)}</b><span class="plus" aria-hidden="true">+</span></a>`).join('')}</div>`}
+function home(){return `<main id="main"><section class="hero"><div class="wrap"><div class="hero-main"><div class="eyebrow">${tr('종합격투기 선수 육성 · 서울','MMA ATHLETE DEVELOPMENT · SEOUL')}</div><h1 class="hero-title">${TB.values.map(v=>`<span>${v[0]}.</span>`).join('')}</h1><div class="hero-bottom"><a class="btn accent" href="#fighters">${tr('선수단 소개','MEET THE TEAM')}</a><p class="prose">${prose(['중량급 선수 육성을 중심으로 한 종합격투기 트레이닝 센터.','A competitive MMA training center focused on developing heavier-weight athletes.'])}</p></div></div><div class="hero-side"><div class="hero-pattern" aria-hidden="true"></div><div class="hero-annotation"><span>LATEST FIGHT RESULT</span><span>12 / 25</span></div><div class="result-card"><div class="r-top"><div><div class="eyebrow">LIGHT HEAVYWEIGHT</div><div class="event-no">MFC 396</div></div><div class="event-result"><b>WIN</b><small>KO / R1</small></div></div><div class="pair"><div class="nick">THE EMPEROR</div><h2>JOO JAEKYUNG</h2><span class="versus">VS</span><h2>BAEK JUNMIN</h2></div><div class="r-bottom"><small>${tr('2025.12.25 · 재경기','DEC 25, 2025 · REMATCH')}</small><a class="btn" href="#records/396">${tr('경기 상세','FIGHT DETAILS')}</a></div></div><div class="tagline">NO PAIN. NO GAIN.</div></div></div></section><div class="ticker"><div class="wrap"><span>TEAM BLACK</span><span>SEOUL / KOREA</span><span>MON – SAT</span><span>10:00 – 23:00</span></div></div><section class="section"><div class="wrap home-updates"><div>${sectionHead('NEWS',tr('선수단 소식','Latest team news'),'news')}${shortList(TB.news.slice(0,3),'news')}</div><div>${sectionHead('NOTICE',tr('운영 및 채용 안내','Operations & notices'),'notice')}${shortList(TB.notices.slice(0,3),'notice')}</div></div></section><section class="section dark-section"><div class="wrap">${sectionHead('THE TEAM',tr('선수와 지도진, 의료지원 스태프','Athletes, coaching & medical support'),'fighters',tr('선수 전체','All fighters'))}<div class="roster">${[TB.people[0],TB.people[1],TB.people[7]].map(cardPerson).join('')}</div></div></section><section class="section compact"><div class="wrap home-info"><div><div class="eyebrow">${tr('일반 회원 운영 시간','MEMBER HOURS')}</div><div class="hours-big">10:00 — 23:00</div><p class="muted">${tr('월–토 · 일요일 및 법정공휴일 휴관','Mon–Sat · Closed Sundays & public holidays')}</p></div><a class="btn" href="#facility">${tr('시설 및 이용 안내','FACILITY INFORMATION')}</a></div></section></main>`}
+function about(id){if(id==='credits')return pageTop('about')+`<main id="main" class="wrap content narrow"><div class="breadcrumb"><a href="#about">ABOUT</a> / ${tr('프로젝트 안내','Project notes')}</div><article class="article"><h2>${tr('비공식 팬 프로젝트 안내','About this fan project')}</h2><p class="prose">${prose(['이 홈페이지는 징크스의 가상 격투기 팀을 모티브로 만든 비상업적 팬 창작물입니다. 실제 구단의 행정·뉴스 사이트가 아닙니다. 공식 로고, 원작 이미지, 캐릭터 재현 이미지를 사용하지 않습니다.','This is a non-commercial fan-made fictional archive inspired by the MMA team in Jinx, not a real organization. No official logos, original images or character reproductions are used.'])}</p><h3>${tr('설정 및 창작의 구분','Canon and fan-created material')}</h3><p class="prose">${prose(['아카이브 시점은 2026년 3월로 설정했으며, MFC 396은 2025년 12월 25일로 배정했습니다. 제공된 원작 경기(MFC 272, 293, 298, 371, 396)와 선수 기본 정보는 유지하고, 원작에서 확정되지 않은 연도·일자, MFC 272의 라운드와 MFC 272·293의 종료 방식, MFC 272 이전의 추가 경기, 선수·코치의 세부 입상 및 경력, 게시물·댓글·일정표는 팬메이드로 창작했습니다. 기부, 전속 계약, 화보, 수상 및 보수 공사 관련 소식은 팬메이드 기사이며 실제 사실을 주장하지 않습니다. 실제 국내 대회의 운영 형식을 참고했으나 수상 기록은 실제 인물이나 단체의 공식 기록이 아닙니다. KFL은 가상 리그입니다. 영문 이름 철자는 잠정 표기이며 전체 전적과 타이틀 유지 여부는 미확인입니다.','The archive is set in March 2026, with MFC 396 dated December 25, 2025. The supplied canon bouts (MFC 272, 293, 298, 371 and 396) and core athlete facts are retained. Unconfirmed calendar dates, the round for MFC 272 and finish methods for MFC 272 and 293, bouts before MFC 272, supplementary athlete and coaching achievements, posts, comments and schedules are fan-created. News about the donation, endorsement, editorial, award and repairs is original fan-created fiction and does not assert real events. Domestic competition formats informed the fictional achievements; these are not official records of real people or organizations. KFL is a fictional league. English spellings are provisional; full career totals and current title status are not asserted.'])}</p><h3>${tr('개인정보 및 서비스','Privacy and services')}</h3><p class="prose">${prose(['실제 채용·상담·결제 및 개인정보 수집 기능은 없습니다. 인트라넷은 가상 기록을 열람하는 연출이며 실제 인증 시스템이 아닙니다.','No real recruitment, counseling, payments or personal data collection takes place. The intranet is a fictional document-reading experience, not real authentication.'])}</p></article></main>`;
+return pageTop('about')+`<main id="main" class="wrap content"><div class="grid2"><div><div class="eyebrow">${tr('훈련 철학','TRAINING PHILOSOPHY')}</div><h2 style="font-size:clamp(35px,5vw,65px);line-height:1.02;letter-spacing:-.06em;margin:10px 0 20px">NO PAIN.<br>NO GAIN.</h2><p class="prose">${prose(['팀블랙은 주재경 관장을 중심으로 운영되는 종합격투기 훈련 센터입니다. 선수 육성을 중심으로 다양한 격투기 종목의 기술 훈련과 실전 스파링, 체력 훈련을 진행합니다.','Team Black is an MMA training center headed by Joo Jaekyung. Its athlete-centered program includes technical martial arts practice, live sparring and conditioning.'])}</p></div><div class="panel"><h2>${tr('선수 육성 체계','Athlete development')}</h2><p class="prose">${prose(['중량급 선수 육성을 중심으로 코치진 및 의료지원 인력이 선수들의 훈련과 회복을 지원합니다. 아마추어 선수도 소속되어 있으며 일반 회원 수업을 별도로 운영합니다.','Coaching and medical staff support athletes’ training and recovery, with an emphasis on heavier weight classes. The team also includes amateur athletes and operates separate member classes.'])}</p><a class="text-link" href="#staff">${tr('지도진 및 스태프','Meet the staff')}</a></div></div><div class="section compact">${sectionHead(tr('훈련 철학','OUR VALUES'),'')}<div class="values">${TB.values.map(v=>`<div class="value"><b>${v[0]}</b><span>${e(v[lang?2:1])}</span></div>`).join('')}</div></div><div class="two-cols"><div class="panel"><h3>${tr('선수단','Fighters')}</h3><p class="prose">${prose(['소속 프로 및 아마추어 선수의 프로필과 경기 기록을 확인할 수 있습니다.','Explore profiles and selected records from the professional and amateur roster.'])}</p><a class="btn" href="#fighters">${tr('선수단 보기','View fighters')}</a></div><div class="panel"><h3>${tr('훈련 환경','Training environment')}</h3><p class="prose">${prose(['MMA, 스파링, 주짓수, 체력 훈련 및 소속 선수 전용 숙소.','MMA, sparring, Brazilian jiu-jitsu, conditioning and athlete accommodation.'])}</p><a class="btn" href="#facility">${tr('시설 보기','View facilities')}</a></div></div><div class="about-project-link"><a href="#about/credits" class="text-link">${tr('프로젝트 안내','Project notes')}</a></div></main>`}
+function rosterPage(page,id){const p=TB.people.find(x=>x.id===id&&x.group===page);if(id&&!p)return notFound();if(!p)return pageTop(page)+`<main id="main" class="wrap content"><div class="roster">${TB.people.filter(p=>p.group===page).map(cardPerson).join('')}</div></main>`;
+const lp=TB.people.find(x=>x.id===p.link);return pageTop(page)+`<main id="main" class="wrap content"><div class="breadcrumb"><a href="#${page}">${headings[page][0]}</a> / ${tx(p.name)}</div><div class="person-hero"><div class="person-info"><div class="eyebrow">${p.nick||tx(p.role)}</div><h2>${e(p.name[1].toUpperCase())}</h2><div>${e(p.name[0])} · ${tx(p.role)}</div><p style="color:#bbb;margin-bottom:0">${tx(p.detail)}</p></div><div class="person-initials" aria-hidden="true">${p.initials}</div></div>${p.age?`<div class="statline"><div class="stat"><span>AGE / ${tr('나이','Years')}</span><b>${p.age}</b></div>${p.height?`<div class="stat"><span>HEIGHT / CM</span><b>${p.height}</b></div><div class="stat"><span>WEIGHT / KG</span><b>${p.weight}</b></div>`: `<div class="stat"><span>${tr('소속','Department')}</span><b style="font-size:clamp(16px,2.6vw,32px)">MEDICAL</b></div>`}</div>`:''}<div class="person-body ${lp?'':'single'}"><div><h3>${tr('프로필','Profile')}</h3><p class="prose">${prose(p.bio)}</p></div>${lp?`<div><h3>${p.id==='dan'?tr('전담 선수','Primary assignment'):tr('전담 지원 스태프','Personal support staff')}</h3><a class="linkpanel" href="#${lp.group}/${lp.id}"><span class="eyebrow">${tx(lp.role)}</span><strong>${tx(lp.name)}</strong><span class="muted">${tr('프로필 확인','View profile')} +</span></a></div>`:''}</div>${p.career?.length?careerSection(p):''}${p.id==='jaekyung'?`<section class="section compact">${sectionHead('SELECTED FIGHT HISTORY',tr('주요 경기 · 전체 전적 아님','Selected bouts · not complete career record'),'records')}${fightTable(TB.fights)}</section>`:''}</main>`}
+function careerSection(p){return `<section class="section compact career-section">${sectionHead(tr('주요 경력','CAREER HIGHLIGHTS'),'')}<div class="career-list">${p.career.map(a=>`<div class="career-row"><span class="career-date">${e(a.when==='PREVIOUS'?tr('이전','Previous'):a.when==='CURRENT'?tr('현재','Current'):a.when)}</span><strong>${tx(a.title)}</strong></div>`).join('')}</div></section>`;}
+function fightTable(fights){return `<div class="table-scroll"><table class="records"><thead><tr><th>EVENT</th><th>${tr('상대','OPPONENT')}</th><th>${tr('결과','RESULT')}</th><th>METHOD</th><th>ROUND</th><th>${tr('시기','DATE')}</th></tr></thead><tbody>${fights.map(f=>`<tr data-url="records/${f.event}"><td class="event"><a href="#records/${f.event}">MFC ${f.event}</a></td><td>${tx(f.opponent)}${f.division==='MIDDLEWEIGHT'?'<small class="record-division">'+tr('미들급','Middleweight')+'</small>':''}</td><td><span class="${f.result==='WIN'?'win':'loss'}">${f.result}</span></td><td>${f.method}</td><td>${f.round??'—'}</td><td>${tx(f.date)}</td></tr>`).join('')}</tbody></table></div>`}
+function records(id){if(id){const f=TB.fights.find(x=>x.event===Number(id));if(!f)return notFound();return pageTop('records')+`<main id="main" class="wrap content narrow"><div class="breadcrumb"><a href="#records">FIGHT RECORD</a> / MFC ${f.event}</div><div class="fight-detail"><div class="eyebrow">${f.event===298?'10TH TITLE DEFENSE BOUT':'MFC / '+(f.division||'LIGHT HEAVYWEIGHT')}</div><h2 class="event-no">MFC ${f.event}</h2><p style="color:#aaa">${tx(f.date)}</p><div class="fight-versus"><div><span class="eyebrow">THE EMPEROR</span><h2>JOO JAEKYUNG</h2></div><span class="vs">VS</span><div><span class="eyebrow">${tr('상대 선수','OPPONENT')}</span><h2>${e(f.opponent[1].toUpperCase())}</h2></div></div><div class="statline"><div class="stat"><span>RESULT</span><b style="color:${f.result==='WIN'?'var(--accent)':'#ec9898'}">${f.result}</b></div><div class="stat"><span>METHOD</span><b>${f.method}</b></div><div class="stat"><span>ROUND</span><b>${f.round??'—'}</b></div></div></div><article class="article"><h2>${tr('경기 기록','Fight report')}</h2><p class="prose">${prose(f.body)}</p>${f.event===298?`<div class="grid2"><div class="panel"><span class="eyebrow">INITIAL DECISION</span><h3>DRAW</h3></div><div class="panel"><span class="eyebrow">SUSPENSION</span><h3>90 DAYS</h3></div></div>`:''}</article><div class="backline"><a class="btn light" href="#records">${tr('목록으로','All records')}</a>${f.related?`<a class="btn" href="#records/${f.related}">${tr('관련 경기','Related bout')} · MFC ${f.related}</a>`:''}</div></main>`;}
+return pageTop('records',tr('주재경 · 주요 MFC 경기','Joo Jaekyung · Selected MFC bouts'))+`<main id="main" class="wrap content"><div class="section-head"><div><div class="eyebrow">THE EMPEROR</div><h2>JOO JAEKYUNG</h2></div><a href="#fighters/jaekyung" class="text-link">${tr('선수 프로필','Athlete profile')}</a></div><div class="board-toolbar"><div class="tabs">${[['all',tr('전체','All')],['WIN',tr('승리','Wins')],['LOSS',tr('패배','Losses')]].map(([v,k])=>`<button class="tab ${filter===v?'active':''}" data-filter="${v}">${k}</button>`).join('')}</div><span class="muted">${tr('전체 커리어 전적이 아닌 주요 경기 기록입니다.','Selected records, not full career totals.')}</span></div>${fightTable(TB.fights.filter(f=>filter==='all'||f.result===filter))}${recordSummary()}</main>`}
+function recordSummary(){
+const wins=TB.fights.filter(f=>f.result==='WIN'),losses=TB.fights.filter(f=>f.result==='LOSS');
+const methods=['KO','TKO','SUB','DEC'];
+return `<section class="section compact"><div class="grid2"><div class="panel"><h2>${tr('등록 경기 결과','Archived bout results')}</h2><div class="archive-stats"><div><span>${tr('등록 경기','BOUTS')}</span><b>${TB.fights.length}</b></div><div><span>${tr('승리','WINS')}</span><b>${wins.length}</b></div><div><span>${tr('패배','LOSSES')}</span><b>${losses.length}</b></div></div><p class="smallnote">${tr('현재 아카이브에 등록된 경기 기준이며 전체 프로 전적은 아닙니다.','Based on the bouts archived here, not his entire professional record.')}</p></div><div class="panel"><h2>${tr('승리 방식','Win methods')}</h2><div class="fight-graph">${methods.map(method=>{const count=wins.filter(f=>f.method===method).length;return `<div class="graph-row method-row"><b>${method}</b><div class="bartrack" aria-hidden="true"><div class="bar" style="width:${count/wins.length*100}%"></div></div><span>${count}${tr('승','')}</span></div>`}).join('')}</div><p class="smallnote">${tr('등록된 승리 경기의 종료 방식별 집계.','Breakdown of wins in this archive.')}</p></div></div></section>`;}
+function facility(){return pageTop('facility')+`<main id="main" class="wrap content"><div class="grid2"><div class="panel"><div class="eyebrow">${tr('일반 회원 이용 시간','MEMBER OPERATING HOURS')}</div><div class="hours-big">10:00 — 23:00</div><div class="hours-row"><span>${tr('월요일 – 토요일','Monday – Saturday')}</span><b>${tr('정상 운영','Open')}</b></div><div class="hours-row"><span>${tr('일요일 / 법정 공휴일','Sundays / public holidays')}</span><b>${tr('휴관','Closed')}</b></div><p class="smallnote">${tr('일반 회원 기준입니다. 선수단 훈련 일정은 별도 운영합니다.','For general members. Athlete schedules are managed separately.')}</p></div><div class="panel"><div class="eyebrow">LOCATION</div><h2 style="font-size:36px;margin:14px 0">${tr('서울 명동 로데오','Myeongdong Rodeo, Seoul')}</h2><p class="prose">${prose(['대한민국 서울특별시','Seoul, Republic of Korea'])}</p></div></div><section class="section compact">${sectionHead('TRAINING & FACILITIES',tr('종목별 훈련 및 선수 지원','Training disciplines & athlete support'))}<div class="grid3">${TB.facilities.map(f=>`<div class="facility"><div class="eyebrow">${f[0]}</div><h3>${e(f[lang?2:1])}</h3><p>${e(f[lang?4:3])}</p></div>`).join('')}</div></section><a class="btn" href="#qa">${tr('시설 및 수업 문의 게시판','View facility & class inquiries')}</a></main>`}
+function personNewsLink(id){const p=TB.people.find(p=>p.id===id);return p?`<a class="btn light article-profile-link" href="#${p.group}/${id}">${tx(p.name)} · ${tr('선수 프로필','Athlete profile')}</a>`:'';}
+function board(page,id){let arr=page==='news'?TB.news:page==='notice'?TB.notices:TB.questions;let types=page==='news'?['all','match','team','media','honors','community']:page==='notice'?['all','general','recruit']:['all','recruit','classes','facility'];if(id){const n=arr.find(x=>x.id===id);if(!n)return notFound();return pageTop(page)+`<main id="main" class="wrap content narrow"><div class="breadcrumb"><a href="#${page}">${headings[page][0]}</a> / ${tx(categories[n.cat])}</div><article class="article"><div class="eyebrow">${tx(categories[n.cat])} ${n.cat==='recruit'&&page==='notice'?'· '+tr('마감','CLOSED'):''}</div><h2>${tx(n.title)}</h2><div class="metaline"><span>${tx(n.date)}</span><span>${page==='qa'?e(n.name):'TEAM BLACK'}</span>${page==='qa'?'<span>'+tr('답변 완료','Answered')+'</span>':''}</div><div class="articlebody">${prose(n.body||TB.recruitment)}</div>${n.answer?`<div class="reply"><div class="eyebrow">TEAM BLACK / ${tr('관리자 답변','ADMIN REPLY')}</div><p class="prose">${prose(n.answer)}</p></div>`:''}${n.fight?`<a class="btn" href="#records/${n.fight}">${tr('관련 경기 기록','Related fight record')} · MFC ${n.fight}</a>`:''}${n.person?personNewsLink(n.person):''}</article><div class="backline"><a class="btn light" href="#${page}">${tr('목록으로','Back to list')}</a></div></main>`;}
+return pageTop(page)+`<main id="main" class="wrap content"><div class="board-toolbar"><div class="tabs">${types.map(k=>`<button data-filter="${k}" aria-pressed="${filter===k}" class="tab ${filter===k?'active':''}">${tx(categories[k])}</button>`).join('')}</div><input class="search" aria-label="${tr('게시물 검색','Search posts')}" placeholder="${tr('제목 또는 내용 검색','Search title or content')}" value="${e(query)}" data-search></div><div id="board-results">${boardResults(page,arr)}</div></main>`}
+function boardResults(page,arr){const q=query.trim().toLowerCase();const filtered=arr.filter(n=>(filter==='all'||filter===n.cat)&&(!q||[...n.title,...(n.body||TB.recruitment),...(n.answer||[])].join(' ').toLowerCase().includes(q)));const pages=Math.max(1,Math.ceil(filtered.length/7));boardPage=Math.min(boardPage,pages);return `<div class="smallnote">${tr('총','Total')} ${filtered.length} ${tr('건','posts')}</div><div class="board">${filtered.length?filtered.slice((boardPage-1)*7,boardPage*7).map(n=>`<a class="board-row ${page==='news'?'news-row':''}" href="#${page}/${n.id}"><span class="category">${tx(categories[n.cat])}</span><div><strong>${tx(n.title)}</strong>${n.name?`<span class="meta">${e(n.name)}</span>`:''}${page==='news'?`<span class="news-deck">${e(sentences(n.body)[0])}</span>`:''}</div><span class="meta date">${tx(n.date)}</span><span class="status">${page==='qa'?tr('답변 완료','Answered'):n.cat==='recruit'?tr('마감','Closed'):'+'}</span></a>`).join(''):`<div class="empty">${tr('검색 결과가 없습니다.','No matching posts.')}</div>`}</div>${pages>1?`<div class="pagination">${Array.from({length:pages},(_,i)=>`<button class="${boardPage===i+1?'active':''}" data-page="${i+1}" aria-label="${tr('페이지','Page')} ${i+1}">${i+1}</button>`).join('')}</div>`:''}`}
+function internalCategory(cat){return ({MEDICAL:tr('의료지원','Medical'),OPERATIONS:tr('일반','General'),FACILITY:tr('시설','Facility'),LOST:tr('분실물','Lost & found'),BIRTHDAY:tr('생일','Birthday'),DINNER:tr('회식','Team dinner'),CASUAL:tr('일상','Casual')})[cat]||cat;}
+function internalComments(item){
+const comments=item.comments||[];
+return `<section class="thread" aria-label="${tr('댓글','Comments')}"><div class="thread-heading"><h3>${tr('댓글','Comments')} <span>${comments.length}</span></h3></div>${comments.length?comments.map(c=>`<div class="thread-comment ${c.replyTo?'nested-reply':''}"><div class="comment-avatar" aria-hidden="true">${e(c.author[0].slice(-2))}</div><div class="comment-content"><div class="comment-meta"><strong>${tx(c.author)}</strong>${c.replyTo?`<span class="reply-label">${tx(c.replyTo)}${tr('에게 답글',' · reply')}</span>`:''}<time>${e(c.time)}</time>${c.author[0]===item.author[0]?`<span class="author-mark">${tr('작성자','Author')}</span>`:''}</div><p class="prose">${prose(c.body)}</p></div></div>`).join(''):`<p class="thread-empty">${tr('등록된 댓글이 없습니다.','No comments yet.')}</p>`}</section>`;
+}
+function scheduleView(id){const team=id==='team-schedule';return `<div class="schedule-header"><div class="eyebrow">TRAINING SCHEDULE</div><h2>${team?tr('선수단 공통 훈련 일정','Team · weekly training schedule'):tr('주재경 선수 주간 훈련 일정','Joo Jaekyung · weekly training schedule')}</h2><div class="schedule-sub">${team?tr('대회 준비 및 개인 일정에 따라 조정됩니다.','Adjusted according to competition preparation and individual schedules.'):tr('훈련 및 정기 치료 · 선수단 내부 공유','Training & regular therapy · shared with the team')}</div></div><nav class="tabs schedule-tabs" aria-label="${tr('훈련 일정 선택','Select schedule')}"><a class="tab ${!team?'active':''}" ${!team?'aria-current="page"':''} href="#intranet/schedule">${tr('주재경 개인 일정','Joo Jaekyung')}</a><a class="tab ${team?'active':''}" ${team?'aria-current="page"':''} href="#intranet/team-schedule">${tr('선수단 공통 일정','Team schedule')}</a></nav><div class="weekly-schedule">${(team?TB.teamSchedule:TB.schedule).map((d,i)=>`<section class="schedule-day"><header><h3>${tx(d.days)}</h3><span>${i===2?'SAT':i===1?'TUE / THU':'MON / WED / FRI'}</span></header><div>${d.rows.map(r=>`<div class="schedule-time-row"><time>${e(r[0])}</time><div>${tx(r[1])}</div></div>`).join('')}</div></section>`).join('')}</div>`;}
+function forumPost(item,free){
+const root=free?'intranet/free':'intranet',title=free?tr('자유게시판','Free board'):tr('내부 공지','Team notices');
+return `<div><div class="breadcrumb"><a href="#${root}">${title}</a> / ${internalCategory(item.cat)}</div><article class="article forum-article"><div class="eyebrow">${internalCategory(item.cat)} / ${free?'FREE BOARD':'TEAM BOARD'}</div><h2>${tx(item.title)}</h2><div class="metaline thread-post-meta"><strong>${tr('작성자','Posted by')} · ${tx(item.author)}</strong><time>${tx(item.date)}</time></div><div class="articlebody">${prose(item.body)}</div>${internalComments(item)}</article><div class="backline"><a class="btn light" href="#${root}">${tr('목록으로','Back to board')}</a></div></div>`;
+}
+function forumList(arr,free){
+const root=free?'intranet/free':'intranet';
+const rows=free?arr.filter(x=>filter==='all'||x.cat===filter):arr;
+const types=['all','CASUAL','LOST','BIRTHDAY','DINNER','FACILITY'].filter(k=>k==='all'||arr.some(x=>x.cat===k));
+return `<div><div class="section-head"><div><h2>${free?tr('자유게시판','FREE BOARD'):tr('내부 공지','TEAM NOTICES')}</h2><p>${free?tr('선수단 일상 및 자유로운 소통','Everyday conversations among team members'):tr('선수단 내부 게시판','Team members’ internal notice board')}</p></div><span class="muted">${rows.length} ${tr('건','posts')}</span></div>${free?`<div class="tabs free-board-tabs" aria-label="${tr('게시판 분류','Board categories')}">${types.map(k=>`<button class="tab ${filter===k?'active':''}" data-filter="${k}" aria-pressed="${filter===k}">${k==='all'?tr('전체','All'):internalCategory(k)}</button>`).join('')}</div>`:''}<div class="board forum-board"><div class="forum-columns"><span>${tr('제목','SUBJECT')}</span><span>${tr('작성자','AUTHOR')}</span><span>${tr('작성일','DATE')}</span></div>${rows.map(x=>`<a href="#${root}/${x.id}" class="forum-row"><div><span class="category">${internalCategory(x.cat)}</span><div class="forum-title"><strong>${tx(x.title)}</strong>${x.comments?.length?`<span class="comment-count">[${x.comments.length}]</span>`:''}</div></div><span class="forum-author">${tx(x.author)}</span><time class="forum-date">${tx(x.date)}</time></a>`).join('')}${!rows.length?`<div class="empty">${tr('등록된 글이 없습니다.','No posts.')}</div>`:''}</div></div>`;
+}
+function intranet(id,postId){
+if(!portal)return pageTop('intranet')+`<main id="main" class="wrap content"><div class="portal-panel"><div class="eyebrow">TEAM BLACK / STAFF ACCESS</div><h2>INTRANET</h2><p class="prose">${prose(['선수단 및 관계자 전용 공간입니다. 열람 코드를 입력해 주세요.','Team members and staff only. Enter your access code.'])}</p><form id="portal-form" class="formlabels"><label for="pin">${tr('열람 코드','Access code')}</label><input class="pin" id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]{4}" required placeholder="••••"><div id="pin-error" role="alert"></div><button class="btn" type="submit">${tr('입장','Enter portal')}</button></form></div></main>`;
+const free=id==='free', scheduled=['schedule','team-schedule'].includes(id);
+const arr=free?TB.freeBoard:TB.internal;
+const item=arr.find(x=>x.id===(free?postId:id));
+const links=`<aside class="portal-menu"><div class="eyebrow" style="color:#aaa">TEAM BLACK / MEMBERS</div><h3>${tr('선수단 게시판','Team board')}</h3><a class="${!scheduled&&!free?'portal-active':''}" ${!scheduled&&!free?'aria-current="page"':''} href="#intranet">${tr('내부 공지','Team notices')}</a><a class="${free?'portal-active':''}" ${free?'aria-current="page"':''} href="#intranet/free">${tr('자유게시판','Free board')}</a><a class="${scheduled?'portal-active':''}" ${scheduled?'aria-current="page"':''} href="#intranet/schedule">${tr('일정표','Schedule')}</a><button class="btn ghost" data-logout>${tr('나가기','Sign out')}</button></aside>`;
+const body=scheduled?scheduleView(id):item?forumPost(item,free):forumList(arr,free);
+return pageTop('intranet')+`<main id="main" class="wrap content"><div class="portal-grid">${links}<div class="portal-content">${body}</div></div></main>`;
+}
+
+function notFound(){return `<main id="main" class="wrap content"><h1>${tr('페이지를 찾을 수 없습니다.','Page not found.')}</h1><a class="btn" href="#home">HOME</a></main>`}
+function render(){const [page='home',id,postId]=path();const key=page+'/'+(id||'')+'/'+(postId||'');if(previousRoute!==key){filter='all';query='';boardPage=1;menu=false;previousRoute=key;}document.documentElement.lang=lang?'en':'ko';document.title=page==='home'?'TEAM BLACK | Fan Archive':(headings[page]?.[0]||'TEAM BLACK')+' | TEAM BLACK';const content=page==='home'?home():page==='about'?about(id):page==='fighters'||page==='staff'?rosterPage(page,id):page==='records'?records(id):page==='facility'?facility():['notice','news','qa'].includes(page)?board(page,id):page==='intranet'?intranet(id,postId):notFound();app.innerHTML=head(page)+content+foot();}
+window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0);});document.addEventListener('click',ev=>{if(ev.target.closest('.skip')){ev.preventDefault();const main=document.querySelector('#main');if(main){main.setAttribute('tabindex','-1');main.focus();main.scrollIntoView();}return;}if(ev.target.closest('.nav a')&&menu){menu=false;document.querySelector('.nav').classList.remove('open');document.querySelector('[data-menu]').setAttribute('aria-expanded','false');}let target=ev.target.closest('button,[data-url]');if(!target)return;if(target.dataset.lang!==undefined){lang=Number(target.dataset.lang);localStorage.setItem('tb-lang',lang?'en':'ko');render();return;}if(target.hasAttribute('data-menu')){menu=!menu;document.querySelector('.nav').classList.toggle('open',menu);target.setAttribute('aria-expanded',String(menu));return;}if(target.hasAttribute('data-logout')){portal=false;if(location.hash==='#intranet')render();else go('intranet');return;}if(target.dataset.filter!==undefined){filter=target.dataset.filter;boardPage=1;render();return;}if(target.dataset.page){boardPage=Number(target.dataset.page);render();return;}if(target.dataset.url&&!ev.target.closest('a'))go(target.dataset.url);});document.addEventListener('input',ev=>{if(!ev.target.hasAttribute('data-search'))return;query=ev.target.value;boardPage=1;const page=path()[0];const arr=page==='notice'?TB.notices:page==='news'?TB.news:TB.questions;document.querySelector('#board-results').innerHTML=boardResults(page,arr);});document.addEventListener('submit',ev=>{if(ev.target.id!=='portal-form')return;ev.preventDefault();if(document.querySelector('#pin').value.trim()==='0621'){portal=true;render();}else document.querySelector('#pin-error').innerHTML='<p class="error">'+tr('코드를 다시 확인해 주세요.','Please check the access code.')+'</p>';});
+render();
+
+})();
+
+</script>
+</body></html>
